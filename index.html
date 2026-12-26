@@ -93,16 +93,17 @@
   .piano-wrap { position: relative; }
   .piano { position: relative; width: 100%; height: 260px; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; touch-action: none; }
   .key { position: absolute; top: 0; height: 100%; cursor: pointer; user-select: none; -webkit-user-select: none; touch-action: none; -webkit-tap-highlight-color: transparent; }
-  .btn-exit-fill {
-    display: none;
-    position: fixed;
-    top: max(8px, env(safe-area-inset-top));
-    right: max(8px, env(safe-area-inset-right));
-    z-index: 20;
-    padding: 6px 10px;
-    font-size: 12px;
-    background: rgba(28, 31, 39, .88);
+  .phone-entry { display: none; }
+  .phone-entry button {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 15px;
+    font-weight: 600;
+    background: var(--accent);
+    color: #20180a;
+    border-color: var(--accent);
   }
+  .phone-bar { display: none; }
   .key.white {
     background: linear-gradient(180deg, #fbfaf6 0%, var(--white-key) 90%);
     border: 1px solid #c9c5bc; border-top: none; border-radius: 0 0 6px 6px;
@@ -254,29 +255,59 @@
     body.score-mode .piano-wrap { flex: 1 1 auto; }
   }
 
-  /* 铺满屏幕：只留琴键 */
-  body.piano-fill {
+  @media (max-width: 900px) {
+    .phone-entry { display: block; }
+  }
+
+  /* 手机弹奏：按手指宽度排键，不再把 32 键挤进一屏 */
+  body.phone-play {
     height: 100%;
     height: 100dvh;
     min-height: 100dvh;
     overflow: hidden;
-    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+    padding: max(6px, env(safe-area-inset-top)) max(6px, env(safe-area-inset-right)) max(6px, env(safe-area-inset-bottom)) max(6px, env(safe-area-inset-left));
     gap: 0;
     align-items: stretch;
     justify-content: stretch;
   }
-  body.piano-fill .wrap { max-width: none; width: 100%; height: 100%; min-height: 0; gap: 0; }
-  body.piano-fill header,
-  body.piano-fill .controls,
-  body.piano-fill .note-display,
-  body.piano-fill .studio,
-  body.piano-fill .help,
-  body.piano-fill .footer,
-  body.piano-fill .score-stage { display: none !important; }
-  body.piano-fill .piano-wrap { flex: 1 1 auto; min-height: 0; height: 100%; display: flex; }
-  body.piano-fill .piano { flex: 1; width: 100%; height: 100%; min-height: 0; border: none; border-radius: 0; }
-  body.piano-fill .btn-exit-fill { display: block; }
-  body.piano-fill .key.black .lbl { display: none; }
+  body.phone-play .wrap { max-width: none; width: 100%; height: 100%; min-height: 0; gap: 6px; }
+  body.phone-play header,
+  body.phone-play .controls,
+  body.phone-play .note-display,
+  body.phone-play .studio,
+  body.phone-play .help,
+  body.phone-play .footer,
+  body.phone-play .score-stage,
+  body.phone-play .phone-entry { display: none !important; }
+  body.phone-play .phone-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex: 0 0 auto;
+  }
+  body.phone-play .phone-bar button { padding: 8px 12px; font-size: 13px; white-space: nowrap; }
+  body.phone-play .phone-range { font-size: 13px; color: var(--accent2); letter-spacing: .04em; }
+  body.phone-play .piano-wrap { flex: 1 1 auto; min-height: 0; display: flex; }
+  body.phone-play .piano {
+    flex: 1;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    border-radius: 0 0 10px 10px;
+    border-top: 8px solid #8d2b2b;
+  }
+  body.phone-play .key.white { border-radius: 0 0 7px 7px; }
+  body.phone-play .key.black { height: 62%; border-radius: 0 0 5px 5px; }
+  body.phone-play .key .lbl { font-size: 12px; bottom: 10px; color: #6f6a62; }
+  body.phone-play .key.black .lbl { display: none; }
+  body.phone-play .key.white .lbl { display: block; }
+  body.phone-play .key.white:not(.c-key) .lbl { font-size: 11px; }
+  @media (orientation: portrait) {
+    body.phone-play .wrap { justify-content: flex-start; }
+    body.phone-play .piano-wrap { flex: 0 0 auto; }
+    body.phone-play .piano { height: min(42vh, 300px); flex: none; }
+  }
 </style>
 </head>
 <body>
@@ -354,7 +385,16 @@
   </div>
 
 
-  <button type="button" class="btn-exit-fill" id="btnExitFill">退出铺满</button>
+  <div class="phone-entry">
+    <button type="button" id="btnPhonePlay">手机弹奏</button>
+  </div>
+
+  <div class="phone-bar" id="phoneBar">
+    <button type="button" id="btnPhoneOctDown">低八度</button>
+    <div class="phone-range" id="phoneRangeLab">C3 – C5</div>
+    <button type="button" id="btnPhoneOctUp">高八度</button>
+    <button type="button" id="btnPhoneExit">退出</button>
+  </div>
 
   <div class="piano-wrap">
     <div class="piano" id="piano"></div>
@@ -368,7 +408,6 @@
       <button type="button" data-panel="theory">乐理识别</button>
       <button type="button" data-panel="improv">即兴续写</button>
       <button type="button" id="btnOpenScore">钢琴谱</button>
-      <button type="button" id="btnFillScreen">铺满屏幕</button>
     </div>
 
     <div class="panel on" id="panel-practice">
@@ -851,78 +890,138 @@
   // ---------- 键盘视图 ----------
   var pianoEl = document.getElementById('piano');
   var keyEls = new Map(); // midi -> element
-  var keysInRange = [];
-  for (var n = LOW; n <= HIGH; n++) { keysInRange.push(n); }
-  var whiteCount = keysInRange.filter(function (n) { return !BLACK[n % 12]; }).length;
-  var whiteW = 100 / whiteCount;
-  var whiteIndexOf = {};
-  var wi = 0;
-  for (var i = LOW; i <= HIGH; i++) {
-    if (!BLACK[i % 12]) { whiteIndexOf[i] = wi; wi++; }
+  var viewLow = LOW;
+  var viewHigh = HIGH;
+
+  function renderPiano(low, high) {
+    viewLow = low;
+    viewHigh = high;
+    pianoEl.innerHTML = '';
+    keyEls.clear();
+    var keysInRange = [];
+    for (var n = low; n <= high; n++) { keysInRange.push(n); }
+    var whiteCount = keysInRange.filter(function (n) { return !BLACK[n % 12]; }).length;
+    var whiteW = 100 / whiteCount;
+    var whiteIndexOf = {};
+    var wi = 0;
+    for (var i = low; i <= high; i++) {
+      if (!BLACK[i % 12]) { whiteIndexOf[i] = wi; wi++; }
+    }
+    keysInRange.forEach(function (midi) {
+      var el = document.createElement('div');
+      el.className = 'key ' + (BLACK[midi % 12] ? 'black' : 'white') + ((midi % 12) === 0 ? ' c-key' : '');
+      el.dataset.note = midi;
+      if (BLACK[midi % 12]) {
+        var leftWhite = midi - 1;
+        if (whiteIndexOf[leftWhite] == null) { return; }
+        var lw = whiteIndexOf[leftWhite];
+        var bw = whiteW * 0.58;
+        el.style.left = 'calc(' + ((lw + 1) * whiteW) + '% - ' + (bw / 2) + '%)';
+        el.style.width = bw + '%';
+      } else {
+        el.style.left = (whiteIndexOf[midi] * whiteW) + '%';
+        el.style.width = whiteW + '%';
+      }
+      var lbl = document.createElement('div');
+      lbl.className = 'lbl';
+      lbl.textContent = noteToName(midi);
+      el.appendChild(lbl);
+      pianoEl.appendChild(el);
+      keyEls.set(midi, el);
+    });
   }
 
-  keysInRange.forEach(function (midi) {
-    var el = document.createElement('div');
-    el.className = 'key ' + (BLACK[midi % 12] ? 'black' : 'white') + ((midi % 12) === 0 ? ' c-key' : '');
-    el.dataset.note = midi;
-    if (BLACK[midi % 12]) {
-      var leftWhite = midi - 1;
-      var lw = whiteIndexOf[leftWhite];
-      var bw = whiteW * 0.62;
-      el.style.left = 'calc(' + ((lw + 1) * whiteW) + '% - ' + (bw / 2) + '%)';
-      el.style.width = bw + '%';
-    } else {
-      el.style.left = (whiteIndexOf[midi] * whiteW) + '%';
-      el.style.width = whiteW + '%';
-    }
-    var lbl = document.createElement('div');
-    lbl.className = 'lbl';
-    lbl.textContent = noteToName(midi);
-    el.appendChild(lbl);
-    pianoEl.appendChild(el);
-    keyEls.set(midi, el);
-  });
+  renderPiano(LOW, HIGH);
 
-  var activePointerMidi = null;
+  var pointerNotes = new Map();
   function midiFromPoint(x, y) {
     var node = document.elementFromPoint(x, y);
     var key = node && node.closest ? node.closest('.key') : null;
     return key ? Number(key.dataset.note) : null;
   }
-  function pressPointerMidi(midi) {
-    if (midi == null || activePointerMidi === midi) return;
-    if (activePointerMidi != null) {
-      AudioEngine.noteOff(activePointerMidi);
-      setKeyActive(activePointerMidi, false);
-      studioOffNote(activePointerMidi);
+  function pressPointer(pointerId, midi) {
+    if (midi == null) return;
+    var prev = pointerNotes.get(pointerId);
+    if (prev === midi) return;
+    if (prev != null) {
+      AudioEngine.noteOff(prev);
+      setKeyActive(prev, false);
+      studioOffNote(prev);
     }
-    activePointerMidi = midi;
+    pointerNotes.set(pointerId, midi);
     AudioEngine.ensure();
     AudioEngine.noteOn(midi, 100);
     setKeyActive(midi, true);
     showNote(midi, 100);
     studioOnNote(midi, 100);
   }
-  function releasePointerMidi() {
-    if (activePointerMidi == null) return;
-    AudioEngine.noteOff(activePointerMidi);
-    setKeyActive(activePointerMidi, false);
-    studioOffNote(activePointerMidi);
-    activePointerMidi = null;
+  function releasePointer(pointerId) {
+    var midi = pointerNotes.get(pointerId);
+    if (midi == null) return;
+    pointerNotes.delete(pointerId);
+    var stillHeld = false;
+    pointerNotes.forEach(function (held) { if (held === midi) stillHeld = true; });
+    if (!stillHeld) {
+      AudioEngine.noteOff(midi);
+      setKeyActive(midi, false);
+      studioOffNote(midi);
+    }
   }
   pianoEl.addEventListener('pointerdown', function (e) {
     e.preventDefault();
     if (pianoEl.setPointerCapture) pianoEl.setPointerCapture(e.pointerId);
-    pressPointerMidi(midiFromPoint(e.clientX, e.clientY));
+    pressPointer(e.pointerId, midiFromPoint(e.clientX, e.clientY));
   });
   pianoEl.addEventListener('pointermove', function (e) {
-    if (activePointerMidi == null) return;
+    if (!pointerNotes.has(e.pointerId)) return;
     var midi = midiFromPoint(e.clientX, e.clientY);
-    if (midi != null) pressPointerMidi(midi);
+    if (midi != null) pressPointer(e.pointerId, midi);
   });
-  pianoEl.addEventListener('pointerup', releasePointerMidi);
-  pianoEl.addEventListener('pointercancel', releasePointerMidi);
+  pianoEl.addEventListener('pointerup', function (e) { releasePointer(e.pointerId); });
+  pianoEl.addEventListener('pointercancel', function (e) { releasePointer(e.pointerId); });
   pianoEl.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+
+  function phoneDefaultRange() {
+    if (window.innerWidth >= window.innerHeight) {
+      if (window.innerWidth < 760) { return { low: 53, high: 72 }; }
+      return { low: 48, high: 72 };
+    }
+    return { low: 60, high: 72 };
+  }
+  function updatePhoneRangeLab() {
+    var lab = document.getElementById('phoneRangeLab');
+    if (lab) { lab.textContent = noteToName(viewLow) + ' – ' + noteToName(viewHigh); }
+  }
+  function enterPhonePlay() {
+    if (document.body.classList.contains('score-mode')) { closeScoreMode(); }
+    document.body.classList.add('phone-play');
+    var range = phoneDefaultRange();
+    renderPiano(range.low, range.high);
+    updatePhoneRangeLab();
+  }
+  function exitPhonePlay() {
+    document.body.classList.remove('phone-play');
+    renderPiano(LOW, HIGH);
+  }
+  function shiftPhoneOctave(dir) {
+    var span = viewHigh - viewLow;
+    var low = viewLow + dir * 12;
+    var high = viewHigh + dir * 12;
+    if (low < LOW) { low = LOW; high = Math.min(HIGH, LOW + span); }
+    if (high > HIGH) { high = HIGH; low = Math.max(LOW, HIGH - span); }
+    renderPiano(low, high);
+    updatePhoneRangeLab();
+  }
+  document.getElementById('btnPhonePlay').addEventListener('click', enterPhonePlay);
+  document.getElementById('btnPhoneExit').addEventListener('click', exitPhonePlay);
+  document.getElementById('btnPhoneOctDown').addEventListener('click', function () { shiftPhoneOctave(-1); });
+  document.getElementById('btnPhoneOctUp').addEventListener('click', function () { shiftPhoneOctave(1); });
+  window.addEventListener('resize', function () {
+    if (!document.body.classList.contains('phone-play')) { return; }
+    var range = phoneDefaultRange();
+    renderPiano(range.low, range.high);
+    updatePhoneRangeLab();
+  });
 
   function setKeyActive(midi, on) {
     var el = keyEls.get(midi);
@@ -1364,7 +1463,7 @@
 
   document.querySelectorAll('.studio-tabs button').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      if (btn.id === 'btnOpenScore' || btn.id === 'btnFillScreen') { return; }
+      if (btn.id === 'btnOpenScore') { return; }
       document.querySelectorAll('.studio-tabs button').forEach(function (b) { b.classList.remove('active'); });
       document.querySelectorAll('.panel').forEach(function (p) { p.classList.remove('on'); });
       btn.classList.add('active');
@@ -1827,35 +1926,6 @@
     }
   }
 
-  var fillUsedFullscreen = false;
-  function enterPianoFill() {
-    if (document.body.classList.contains('score-mode')) { closeScoreMode(); }
-    document.body.classList.add('piano-fill');
-    var root = document.documentElement;
-    if (root.requestFullscreen) {
-      root.requestFullscreen().then(function () {
-        fillUsedFullscreen = true;
-      }).catch(function () {});
-    }
-  }
-
-  function exitPianoFill() {
-    fillUsedFullscreen = false;
-    document.body.classList.remove('piano-fill');
-    if (document.fullscreenElement && document.exitFullscreen) {
-      document.exitFullscreen().catch(function () {});
-    }
-  }
-
-  document.getElementById('btnFillScreen').addEventListener('click', enterPianoFill);
-  document.getElementById('btnExitFill').addEventListener('click', exitPianoFill);
-  document.addEventListener('fullscreenchange', function () {
-    if (!document.fullscreenElement && fillUsedFullscreen) {
-      fillUsedFullscreen = false;
-      document.body.classList.remove('piano-fill');
-    }
-  });
-
   document.getElementById('btnOpenScore').addEventListener('click', openScoreMode);
   document.getElementById('btnScoreExit').addEventListener('click', closeScoreMode);
   scoreSelect.addEventListener('change', function () {
@@ -1935,8 +2005,8 @@
     else { renderScoreBoard(); }
   });
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && document.body.classList.contains('piano-fill')) {
-      exitPianoFill();
+    if (e.key === 'Escape' && document.body.classList.contains('phone-play')) {
+      exitPhonePlay();
       return;
     }
     if (e.key === 'Escape' && document.body.classList.contains('score-mode')) {
