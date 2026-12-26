@@ -2,7 +2,9 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <title>MIDI 钢琴</title>
 <style>
   :root {
@@ -28,11 +30,14 @@
     background: radial-gradient(1200px 600px at 50% -10%, #20242f 0%, var(--bg) 60%);
     color: var(--text);
     min-height: 100vh;
+    min-height: 100dvh;
     padding: 24px 20px 40px;
+    padding: max(24px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) max(40px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 18px;
+    overscroll-behavior: none;
   }
   .wrap { width: 100%; max-width: 1080px; display: flex; flex-direction: column; gap: 18px; }
 
@@ -86,8 +91,9 @@
 
   /* 键盘 */
   .piano-wrap { position: relative; }
-  .piano { position: relative; width: 100%; height: 260px; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; padding: 0 8px 0 0; }
-  .key { position: absolute; top: 0; height: 100%; cursor: pointer; user-select: none; -webkit-user-select: none; }
+  .piano { position: relative; width: 100%; height: 260px; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; touch-action: none; }
+  .key { position: absolute; top: 0; height: 100%; cursor: pointer; user-select: none; -webkit-user-select: none; touch-action: none; -webkit-tap-highlight-color: transparent; }
+  .rotate-hint { display: none; font-size: 12px; color: var(--accent2); background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; text-align: center; }
   .key.white {
     background: linear-gradient(180deg, #fbfaf6 0%, var(--white-key) 90%);
     border: 1px solid #c9c5bc; border-top: none; border-radius: 0 0 6px 6px;
@@ -172,6 +178,73 @@
   .score-paste.on { display: block; }
   .score-status { font-size: 13px; color: var(--accent2); }
   .score-file { display: none; }
+
+  /* 手机竖屏：琴键完整可见，标签不互相挤 */
+  @media (max-width: 720px) and (orientation: portrait) {
+    body { padding: max(12px, env(safe-area-inset-top)) max(10px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(10px, env(safe-area-inset-left)); gap: 10px; }
+    .wrap { gap: 10px; }
+    .title h1 { font-size: 18px; }
+    .controls { gap: 10px; padding: 10px 12px; }
+    .note-display { padding: 8px 12px; }
+    .note-name { font-size: 22px; min-width: 52px; }
+    .piano { height: min(42vh, 320px); border-radius: 10px; }
+    .key .lbl { font-size: 8px; bottom: 6px; }
+    .key.black .lbl { display: none; }
+    .key.white:not(.c-key) .lbl { display: none; }
+    .rotate-hint { display: block; }
+    .help { font-size: 11px; }
+    .studio-tabs button, .toolbar button, .score-toolbar button { padding: 7px 10px; }
+  }
+
+  /* 手机横屏：一屏放下整排琴键 */
+  @media (orientation: landscape) and (max-height: 540px) {
+    html, body { height: 100%; height: 100dvh; overflow: hidden; }
+    body {
+      padding: max(6px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right)) max(6px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
+      gap: 0;
+      align-items: stretch;
+      justify-content: stretch;
+    }
+    .wrap { max-width: none; height: 100%; min-height: 0; gap: 6px; }
+    header { flex-wrap: nowrap; gap: 8px; }
+    .title h1 { font-size: 15px; letter-spacing: 0; }
+    .title .sub, .status .name, .note-display, .help, .footer, .rotate-hint { display: none; }
+    .status { padding: 4px 8px; }
+    .status .txt { font-size: 12px; }
+    .controls {
+      flex-wrap: nowrap;
+      gap: 8px;
+      padding: 6px 8px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    .ctl { flex-direction: row; align-items: center; gap: 6px; }
+    .ctl label { display: none; }
+    button, select { padding: 6px 8px; font-size: 12px; white-space: nowrap; }
+    .controls { scrollbar-width: none; }
+    .controls::-webkit-scrollbar { display: none; }
+    input[type=range] { width: 56px; }
+    select { min-width: 76px; }
+    .value { min-width: 20px; }
+    .controls { gap: 6px; padding: 6px; }
+    .studio { gap: 6px; }
+    .studio .panel { display: none !important; }
+    .studio-tabs button { padding: 5px 8px; font-size: 12px; }
+    .piano-wrap { flex: 1 1 auto; min-height: 0; display: flex; }
+    .piano { flex: 1; height: auto; min-height: 148px; border-radius: 8px; }
+    .key.white { border-radius: 0 0 4px 4px; }
+    .key .lbl { font-size: 9px; bottom: 4px; }
+    .key.black .lbl { display: none; }
+    body.score-mode { padding: max(6px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right)) max(6px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left)); }
+    body.score-mode .wrap { gap: 6px; }
+    body.score-mode .score-stage { padding: 6px 8px; gap: 4px; flex: 0 0 auto; }
+    body.score-mode .score-meta, body.score-mode .score-status { display: none; }
+    body.score-mode .score-board { min-height: 0; max-height: 96px; padding: 6px 8px 8px; }
+    body.score-mode .score-note .deg { font-size: 18px; }
+    body.score-mode .score-note .letter { margin-top: 2px; font-size: 10px; }
+    body.score-mode .piano { height: auto; }
+    body.score-mode .piano-wrap { flex: 1 1 auto; }
+  }
 </style>
 </head>
 <body>
@@ -248,6 +321,8 @@
     <div class="score-status" id="scoreStatus">还没开始跟弹</div>
   </div>
 
+
+  <div class="rotate-hint">把手机横过来，整排琴键会铺满这一屏。</div>
 
   <div class="piano-wrap">
     <div class="piano" id="piano"></div>
@@ -755,7 +830,7 @@
 
   keysInRange.forEach(function (midi) {
     var el = document.createElement('div');
-    el.className = 'key ' + (BLACK[midi % 12] ? 'black' : 'white');
+    el.className = 'key ' + (BLACK[midi % 12] ? 'black' : 'white') + ((midi % 12) === 0 ? ' c-key' : '');
     el.dataset.note = midi;
     if (BLACK[midi % 12]) {
       var leftWhite = midi - 1;
@@ -771,28 +846,50 @@
     lbl.className = 'lbl';
     lbl.textContent = noteToName(midi);
     el.appendChild(lbl);
-    // 鼠标弹奏
-    el.addEventListener('pointerdown', function (e) {
-      e.preventDefault();
-      AudioEngine.ensure();
-      AudioEngine.noteOn(midi, 100);
-      setKeyActive(midi, true);
-      showNote(midi, 100);
-      studioOnNote(midi, 100);
-    });
-    el.addEventListener('pointerup', function () {
-      AudioEngine.noteOff(midi);
-      setKeyActive(midi, false);
-      studioOffNote(midi);
-    });
-    el.addEventListener('pointerleave', function () {
-      AudioEngine.noteOff(midi);
-      studioOffNote(midi);
-      setKeyActive(midi, false);
-    });
     pianoEl.appendChild(el);
     keyEls.set(midi, el);
   });
+
+  var activePointerMidi = null;
+  function midiFromPoint(x, y) {
+    var node = document.elementFromPoint(x, y);
+    var key = node && node.closest ? node.closest('.key') : null;
+    return key ? Number(key.dataset.note) : null;
+  }
+  function pressPointerMidi(midi) {
+    if (midi == null || activePointerMidi === midi) return;
+    if (activePointerMidi != null) {
+      AudioEngine.noteOff(activePointerMidi);
+      setKeyActive(activePointerMidi, false);
+      studioOffNote(activePointerMidi);
+    }
+    activePointerMidi = midi;
+    AudioEngine.ensure();
+    AudioEngine.noteOn(midi, 100);
+    setKeyActive(midi, true);
+    showNote(midi, 100);
+    studioOnNote(midi, 100);
+  }
+  function releasePointerMidi() {
+    if (activePointerMidi == null) return;
+    AudioEngine.noteOff(activePointerMidi);
+    setKeyActive(activePointerMidi, false);
+    studioOffNote(activePointerMidi);
+    activePointerMidi = null;
+  }
+  pianoEl.addEventListener('pointerdown', function (e) {
+    e.preventDefault();
+    if (pianoEl.setPointerCapture) pianoEl.setPointerCapture(e.pointerId);
+    pressPointerMidi(midiFromPoint(e.clientX, e.clientY));
+  });
+  pianoEl.addEventListener('pointermove', function (e) {
+    if (activePointerMidi == null) return;
+    var midi = midiFromPoint(e.clientX, e.clientY);
+    if (midi != null) pressPointerMidi(midi);
+  });
+  pianoEl.addEventListener('pointerup', releasePointerMidi);
+  pianoEl.addEventListener('pointercancel', releasePointerMidi);
+  pianoEl.addEventListener('contextmenu', function (e) { e.preventDefault(); });
 
   function setKeyActive(midi, on) {
     var el = keyEls.get(midi);

@@ -8,6 +8,8 @@
 
 用 Chrome 或 Edge 打开上面的网址，或打开本地的 `index.html`。`midi-piano-samples` 文件夹要和页面放在一起。
 
+手机请横过来用。横屏时整排 F2 到 C5 会铺满这一屏，不用上下翻找琴键。
+
 ## 能做什么
 
 - 连接 MIDI 键盘，虚拟琴键同步亮起；没接设备时，白键用 `A S D F G H J K L ; '`，黑键用 `W E T Y U O P`
