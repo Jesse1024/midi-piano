@@ -104,6 +104,7 @@
     border-color: var(--accent);
   }
   .phone-bar { display: none; }
+  .phone-stage { display: contents; }
   .key.white {
     background: linear-gradient(180deg, #fbfaf6 0%, var(--white-key) 90%);
     border: 1px solid #c9c5bc; border-top: none; border-radius: 0 0 6px 6px;
@@ -288,6 +289,15 @@
   }
   body.phone-play .phone-bar button { padding: 8px 12px; font-size: 13px; white-space: nowrap; }
   body.phone-play .phone-range { font-size: 13px; color: var(--accent2); letter-spacing: .04em; }
+  body.phone-play .phone-stage {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-height: 0;
+    width: 100%;
+    height: 100%;
+    gap: 6px;
+  }
   body.phone-play .piano-wrap { flex: 1 1 auto; min-height: 0; display: flex; }
   body.phone-play .piano {
     flex: 1;
@@ -304,9 +314,33 @@
   body.phone-play .key.white .lbl { display: block; }
   body.phone-play .key.white:not(.c-key) .lbl { font-size: 11px; }
   @media (orientation: portrait) {
-    body.phone-play .wrap { justify-content: flex-start; }
-    body.phone-play .piano-wrap { flex: 0 0 auto; }
-    body.phone-play .piano { height: min(42vh, 300px); flex: none; }
+    body.phone-play {
+      padding: 0;
+    }
+    body.phone-play .wrap {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+    body.phone-play .phone-stage {
+      position: fixed;
+      top: 0;
+      left: 100vw;
+      left: 100dvw;
+      width: 100vh;
+      width: 100dvh;
+      height: 100vw;
+      height: 100dvw;
+      transform: rotate(90deg);
+      transform-origin: 0 0;
+      padding: 6px;
+      box-sizing: border-box;
+      background: var(--bg);
+      z-index: 5;
+    }
+    body.phone-play .piano-wrap { flex: 1 1 auto; }
+    body.phone-play .piano { height: auto; flex: 1; }
   }
 </style>
 </head>
@@ -389,15 +423,17 @@
     <button type="button" id="btnPhonePlay">手机弹奏</button>
   </div>
 
-  <div class="phone-bar" id="phoneBar">
-    <button type="button" id="btnPhoneOctDown">低八度</button>
-    <div class="phone-range" id="phoneRangeLab">C3 – C5</div>
-    <button type="button" id="btnPhoneOctUp">高八度</button>
-    <button type="button" id="btnPhoneExit">退出</button>
-  </div>
+  <div class="phone-stage" id="phoneStage">
+    <div class="phone-bar" id="phoneBar">
+      <button type="button" id="btnPhoneOctDown">低八度</button>
+      <div class="phone-range" id="phoneRangeLab">C3 – C5</div>
+      <button type="button" id="btnPhoneOctUp">高八度</button>
+      <button type="button" id="btnPhoneExit">退出</button>
+    </div>
 
-  <div class="piano-wrap">
-    <div class="piano" id="piano"></div>
+    <div class="piano-wrap">
+      <div class="piano" id="piano"></div>
+    </div>
   </div>
 
 
@@ -982,11 +1018,7 @@
   pianoEl.addEventListener('contextmenu', function (e) { e.preventDefault(); });
 
   function phoneDefaultRange() {
-    if (window.innerWidth >= window.innerHeight) {
-      if (window.innerWidth < 760) { return { low: 53, high: 72 }; }
-      return { low: 48, high: 72 };
-    }
-    return { low: 60, high: 72 };
+    return { low: 48, high: 72 };
   }
   function updatePhoneRangeLab() {
     var lab = document.getElementById('phoneRangeLab');
