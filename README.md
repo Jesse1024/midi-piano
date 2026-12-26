@@ -1,8 +1,12 @@
 # MIDI 钢琴
 
+打开：<https://jesse1024.github.io/midi-piano/>
+
+仓库：<https://github.com/Jesse1024/midi-piano>
+
 本地网页钢琴：接 MIDI 键盘，或用电脑键盘、鼠标弹。带简谱跟弹、练琴、录音卷帘、乐理识别和即兴续写。
 
-用 Chrome 或 Edge 打开 `index.html`。`midi-piano-samples` 文件夹要和页面放在一起。
+用 Chrome 或 Edge 打开上面的网址，或打开本地的 `index.html`。`midi-piano-samples` 文件夹要和页面放在一起。
 
 ## 能做什么
 
