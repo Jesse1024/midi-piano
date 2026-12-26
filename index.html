@@ -93,7 +93,16 @@
   .piano-wrap { position: relative; }
   .piano { position: relative; width: 100%; height: 260px; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; touch-action: none; }
   .key { position: absolute; top: 0; height: 100%; cursor: pointer; user-select: none; -webkit-user-select: none; touch-action: none; -webkit-tap-highlight-color: transparent; }
-  .rotate-hint { display: none; font-size: 12px; color: var(--accent2); background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; text-align: center; }
+  .btn-exit-fill {
+    display: none;
+    position: fixed;
+    top: max(8px, env(safe-area-inset-top));
+    right: max(8px, env(safe-area-inset-right));
+    z-index: 20;
+    padding: 6px 10px;
+    font-size: 12px;
+    background: rgba(28, 31, 39, .88);
+  }
   .key.white {
     background: linear-gradient(180deg, #fbfaf6 0%, var(--white-key) 90%);
     border: 1px solid #c9c5bc; border-top: none; border-radius: 0 0 6px 6px;
@@ -191,7 +200,6 @@
     .key .lbl { font-size: 8px; bottom: 6px; }
     .key.black .lbl { display: none; }
     .key.white:not(.c-key) .lbl { display: none; }
-    .rotate-hint { display: block; }
     .help { font-size: 11px; }
     .studio-tabs button, .toolbar button, .score-toolbar button { padding: 7px 10px; }
   }
@@ -208,7 +216,7 @@
     .wrap { max-width: none; height: 100%; min-height: 0; gap: 6px; }
     header { flex-wrap: nowrap; gap: 8px; }
     .title h1 { font-size: 15px; letter-spacing: 0; }
-    .title .sub, .status .name, .note-display, .help, .footer, .rotate-hint { display: none; }
+    .title .sub, .status .name, .note-display, .help, .footer { display: none; }
     .status { padding: 4px 8px; }
     .status .txt { font-size: 12px; }
     .controls {
@@ -245,6 +253,30 @@
     body.score-mode .piano { height: auto; }
     body.score-mode .piano-wrap { flex: 1 1 auto; }
   }
+
+  /* 铺满屏幕：只留琴键 */
+  body.piano-fill {
+    height: 100%;
+    height: 100dvh;
+    min-height: 100dvh;
+    overflow: hidden;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+    gap: 0;
+    align-items: stretch;
+    justify-content: stretch;
+  }
+  body.piano-fill .wrap { max-width: none; width: 100%; height: 100%; min-height: 0; gap: 0; }
+  body.piano-fill header,
+  body.piano-fill .controls,
+  body.piano-fill .note-display,
+  body.piano-fill .studio,
+  body.piano-fill .help,
+  body.piano-fill .footer,
+  body.piano-fill .score-stage { display: none !important; }
+  body.piano-fill .piano-wrap { flex: 1 1 auto; min-height: 0; height: 100%; display: flex; }
+  body.piano-fill .piano { flex: 1; width: 100%; height: 100%; min-height: 0; border: none; border-radius: 0; }
+  body.piano-fill .btn-exit-fill { display: block; }
+  body.piano-fill .key.black .lbl { display: none; }
 </style>
 </head>
 <body>
@@ -322,7 +354,7 @@
   </div>
 
 
-  <div class="rotate-hint">把手机横过来，整排琴键会铺满这一屏。</div>
+  <button type="button" class="btn-exit-fill" id="btnExitFill">退出铺满</button>
 
   <div class="piano-wrap">
     <div class="piano" id="piano"></div>
@@ -336,6 +368,7 @@
       <button type="button" data-panel="theory">乐理识别</button>
       <button type="button" data-panel="improv">即兴续写</button>
       <button type="button" id="btnOpenScore">钢琴谱</button>
+      <button type="button" id="btnFillScreen">铺满屏幕</button>
     </div>
 
     <div class="panel on" id="panel-practice">
@@ -1331,7 +1364,7 @@
 
   document.querySelectorAll('.studio-tabs button').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      if (btn.id === 'btnOpenScore') { return; }
+      if (btn.id === 'btnOpenScore' || btn.id === 'btnFillScreen') { return; }
       document.querySelectorAll('.studio-tabs button').forEach(function (b) { b.classList.remove('active'); });
       document.querySelectorAll('.panel').forEach(function (p) { p.classList.remove('on'); });
       btn.classList.add('active');
@@ -1794,6 +1827,35 @@
     }
   }
 
+  var fillUsedFullscreen = false;
+  function enterPianoFill() {
+    if (document.body.classList.contains('score-mode')) { closeScoreMode(); }
+    document.body.classList.add('piano-fill');
+    var root = document.documentElement;
+    if (root.requestFullscreen) {
+      root.requestFullscreen().then(function () {
+        fillUsedFullscreen = true;
+      }).catch(function () {});
+    }
+  }
+
+  function exitPianoFill() {
+    fillUsedFullscreen = false;
+    document.body.classList.remove('piano-fill');
+    if (document.fullscreenElement && document.exitFullscreen) {
+      document.exitFullscreen().catch(function () {});
+    }
+  }
+
+  document.getElementById('btnFillScreen').addEventListener('click', enterPianoFill);
+  document.getElementById('btnExitFill').addEventListener('click', exitPianoFill);
+  document.addEventListener('fullscreenchange', function () {
+    if (!document.fullscreenElement && fillUsedFullscreen) {
+      fillUsedFullscreen = false;
+      document.body.classList.remove('piano-fill');
+    }
+  });
+
   document.getElementById('btnOpenScore').addEventListener('click', openScoreMode);
   document.getElementById('btnScoreExit').addEventListener('click', closeScoreMode);
   scoreSelect.addEventListener('change', function () {
@@ -1873,6 +1935,10 @@
     else { renderScoreBoard(); }
   });
   document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && document.body.classList.contains('piano-fill')) {
+      exitPianoFill();
+      return;
+    }
     if (e.key === 'Escape' && document.body.classList.contains('score-mode')) {
       closeScoreMode();
     }
