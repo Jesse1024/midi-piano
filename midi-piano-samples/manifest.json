@@ -1,0 +1,2933 @@
+{
+  "range": {
+    "minMidi": 41,
+    "maxMidi": 72,
+    "minNote": "F2",
+    "maxNote": "C5"
+  },
+  "format": {
+    "container": "ogg",
+    "codec": "libvorbis",
+    "quality": "-q:a 4"
+  },
+  "banks": [
+    {
+      "id": "salamander-yamaha-c5",
+      "label": "Salamander Grand Piano V3 (Yamaha C5)",
+      "license": "CC-BY 3.0; original author also released the samples with a public-domain note",
+      "credit": "Alexander Holm",
+      "source": "https://github.com/sfzinstruments/SalamanderGrandPiano/tree/master/Samples",
+      "chromatic": false,
+      "layers": [
+        "v2",
+        "v6",
+        "v10",
+        "v14"
+      ],
+      "noteNaming": "Output names use ASCII sharps with s (Ds2, Fs2). GitHub source files use # (D#2v2.flac).",
+      "notes": [
+        {
+          "name": "Ds2",
+          "midi": 39,
+          "sourceName": "D#2",
+          "files": {
+            "v2": "salamander/Ds2_v2.ogg",
+            "v6": "salamander/Ds2_v6.ogg",
+            "v10": "salamander/Ds2_v10.ogg",
+            "v14": "salamander/Ds2_v14.ogg"
+          }
+        },
+        {
+          "name": "Fs2",
+          "midi": 42,
+          "sourceName": "F#2",
+          "files": {
+            "v2": "salamander/Fs2_v2.ogg",
+            "v6": "salamander/Fs2_v6.ogg",
+            "v10": "salamander/Fs2_v10.ogg",
+            "v14": "salamander/Fs2_v14.ogg"
+          }
+        },
+        {
+          "name": "A2",
+          "midi": 45,
+          "sourceName": "A2",
+          "files": {
+            "v2": "salamander/A2_v2.ogg",
+            "v6": "salamander/A2_v6.ogg",
+            "v10": "salamander/A2_v10.ogg",
+            "v14": "salamander/A2_v14.ogg"
+          }
+        },
+        {
+          "name": "C3",
+          "midi": 48,
+          "sourceName": "C3",
+          "files": {
+            "v2": "salamander/C3_v2.ogg",
+            "v6": "salamander/C3_v6.ogg",
+            "v10": "salamander/C3_v10.ogg",
+            "v14": "salamander/C3_v14.ogg"
+          }
+        },
+        {
+          "name": "Ds3",
+          "midi": 51,
+          "sourceName": "D#3",
+          "files": {
+            "v2": "salamander/Ds3_v2.ogg",
+            "v6": "salamander/Ds3_v6.ogg",
+            "v10": "salamander/Ds3_v10.ogg",
+            "v14": "salamander/Ds3_v14.ogg"
+          }
+        },
+        {
+          "name": "Fs3",
+          "midi": 54,
+          "sourceName": "F#3",
+          "files": {
+            "v2": "salamander/Fs3_v2.ogg",
+            "v6": "salamander/Fs3_v6.ogg",
+            "v10": "salamander/Fs3_v10.ogg",
+            "v14": "salamander/Fs3_v14.ogg"
+          }
+        },
+        {
+          "name": "A3",
+          "midi": 57,
+          "sourceName": "A3",
+          "files": {
+            "v2": "salamander/A3_v2.ogg",
+            "v6": "salamander/A3_v6.ogg",
+            "v10": "salamander/A3_v10.ogg",
+            "v14": "salamander/A3_v14.ogg"
+          }
+        },
+        {
+          "name": "C4",
+          "midi": 60,
+          "sourceName": "C4",
+          "files": {
+            "v2": "salamander/C4_v2.ogg",
+            "v6": "salamander/C4_v6.ogg",
+            "v10": "salamander/C4_v10.ogg",
+            "v14": "salamander/C4_v14.ogg"
+          }
+        },
+        {
+          "name": "Ds4",
+          "midi": 63,
+          "sourceName": "D#4",
+          "files": {
+            "v2": "salamander/Ds4_v2.ogg",
+            "v6": "salamander/Ds4_v6.ogg",
+            "v10": "salamander/Ds4_v10.ogg",
+            "v14": "salamander/Ds4_v14.ogg"
+          }
+        },
+        {
+          "name": "Fs4",
+          "midi": 66,
+          "sourceName": "F#4",
+          "files": {
+            "v2": "salamander/Fs4_v2.ogg",
+            "v6": "salamander/Fs4_v6.ogg",
+            "v10": "salamander/Fs4_v10.ogg",
+            "v14": "salamander/Fs4_v14.ogg"
+          }
+        },
+        {
+          "name": "A4",
+          "midi": 69,
+          "sourceName": "A4",
+          "files": {
+            "v2": "salamander/A4_v2.ogg",
+            "v6": "salamander/A4_v6.ogg",
+            "v10": "salamander/A4_v10.ogg",
+            "v14": "salamander/A4_v14.ogg"
+          }
+        },
+        {
+          "name": "C5",
+          "midi": 72,
+          "sourceName": "C5",
+          "files": {
+            "v2": "salamander/C5_v2.ogg",
+            "v6": "salamander/C5_v6.ogg",
+            "v10": "salamander/C5_v10.ogg",
+            "v14": "salamander/C5_v14.ogg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "iowa-steinway-b",
+      "label": "University of Iowa MIS Steinway piano",
+      "license": "Free for any projects, including commercial use (University of Iowa Musical Instrument Samples)",
+      "credit": "University of Iowa Electronic Music Studios",
+      "source": "https://theremin.music.uiowa.edu/MISpiano.html",
+      "chromatic": true,
+      "layers": [
+        "mf",
+        "ff"
+      ],
+      "noteNaming": "Output names use ASCII sharps (Cs4, Ds4, Fs4, Gs4, As4). Iowa source files use flats (Db4, Eb4, Gb4, Ab4, Bb4).",
+      "sourceNameMap": {
+        "F2": "F2",
+        "Fs2": "Gb2",
+        "G2": "G2",
+        "Gs2": "Ab2",
+        "A2": "A2",
+        "As2": "Bb2",
+        "B2": "B2",
+        "C3": "C3",
+        "Cs3": "Db3",
+        "D3": "D3",
+        "Ds3": "Eb3",
+        "E3": "E3",
+        "F3": "F3",
+        "Fs3": "Gb3",
+        "G3": "G3",
+        "Gs3": "Ab3",
+        "A3": "A3",
+        "As3": "Bb3",
+        "B3": "B3",
+        "C4": "C4",
+        "Cs4": "Db4",
+        "D4": "D4",
+        "Ds4": "Eb4",
+        "E4": "E4",
+        "F4": "F4",
+        "Fs4": "Gb4",
+        "G4": "G4",
+        "Gs4": "Ab4",
+        "A4": "A4",
+        "As4": "Bb4",
+        "B4": "B4",
+        "C5": "C5"
+      },
+      "notes": [
+        {
+          "name": "F2",
+          "midi": 41,
+          "sourceName": "F2",
+          "files": {
+            "mf": "iowa/F2_mf.ogg",
+            "ff": "iowa/F2_ff.ogg"
+          }
+        },
+        {
+          "name": "Fs2",
+          "midi": 42,
+          "sourceName": "Gb2",
+          "files": {
+            "mf": "iowa/Fs2_mf.ogg",
+            "ff": "iowa/Fs2_ff.ogg"
+          }
+        },
+        {
+          "name": "G2",
+          "midi": 43,
+          "sourceName": "G2",
+          "files": {
+            "mf": "iowa/G2_mf.ogg",
+            "ff": "iowa/G2_ff.ogg"
+          }
+        },
+        {
+          "name": "Gs2",
+          "midi": 44,
+          "sourceName": "Ab2",
+          "files": {
+            "mf": "iowa/Gs2_mf.ogg",
+            "ff": "iowa/Gs2_ff.ogg"
+          }
+        },
+        {
+          "name": "A2",
+          "midi": 45,
+          "sourceName": "A2",
+          "files": {
+            "mf": "iowa/A2_mf.ogg",
+            "ff": "iowa/A2_ff.ogg"
+          }
+        },
+        {
+          "name": "As2",
+          "midi": 46,
+          "sourceName": "Bb2",
+          "files": {
+            "mf": "iowa/As2_mf.ogg",
+            "ff": "iowa/As2_ff.ogg"
+          }
+        },
+        {
+          "name": "B2",
+          "midi": 47,
+          "sourceName": "B2",
+          "files": {
+            "mf": "iowa/B2_mf.ogg",
+            "ff": "iowa/B2_ff.ogg"
+          }
+        },
+        {
+          "name": "C3",
+          "midi": 48,
+          "sourceName": "C3",
+          "files": {
+            "mf": "iowa/C3_mf.ogg",
+            "ff": "iowa/C3_ff.ogg"
+          }
+        },
+        {
+          "name": "Cs3",
+          "midi": 49,
+          "sourceName": "Db3",
+          "files": {
+            "mf": "iowa/Cs3_mf.ogg",
+            "ff": "iowa/Cs3_ff.ogg"
+          }
+        },
+        {
+          "name": "D3",
+          "midi": 50,
+          "sourceName": "D3",
+          "files": {
+            "mf": "iowa/D3_mf.ogg",
+            "ff": "iowa/D3_ff.ogg"
+          }
+        },
+        {
+          "name": "Ds3",
+          "midi": 51,
+          "sourceName": "Eb3",
+          "files": {
+            "mf": "iowa/Ds3_mf.ogg",
+            "ff": "iowa/Ds3_ff.ogg"
+          }
+        },
+        {
+          "name": "E3",
+          "midi": 52,
+          "sourceName": "E3",
+          "files": {
+            "mf": "iowa/E3_mf.ogg",
+            "ff": "iowa/E3_ff.ogg"
+          }
+        },
+        {
+          "name": "F3",
+          "midi": 53,
+          "sourceName": "F3",
+          "files": {
+            "mf": "iowa/F3_mf.ogg",
+            "ff": "iowa/F3_ff.ogg"
+          }
+        },
+        {
+          "name": "Fs3",
+          "midi": 54,
+          "sourceName": "Gb3",
+          "files": {
+            "mf": "iowa/Fs3_mf.ogg",
+            "ff": "iowa/Fs3_ff.ogg"
+          }
+        },
+        {
+          "name": "G3",
+          "midi": 55,
+          "sourceName": "G3",
+          "files": {
+            "mf": "iowa/G3_mf.ogg",
+            "ff": "iowa/G3_ff.ogg"
+          }
+        },
+        {
+          "name": "Gs3",
+          "midi": 56,
+          "sourceName": "Ab3",
+          "files": {
+            "mf": "iowa/Gs3_mf.ogg",
+            "ff": "iowa/Gs3_ff.ogg"
+          }
+        },
+        {
+          "name": "A3",
+          "midi": 57,
+          "sourceName": "A3",
+          "files": {
+            "mf": "iowa/A3_mf.ogg",
+            "ff": "iowa/A3_ff.ogg"
+          }
+        },
+        {
+          "name": "As3",
+          "midi": 58,
+          "sourceName": "Bb3",
+          "files": {
+            "mf": "iowa/As3_mf.ogg",
+            "ff": "iowa/As3_ff.ogg"
+          }
+        },
+        {
+          "name": "B3",
+          "midi": 59,
+          "sourceName": "B3",
+          "files": {
+            "mf": "iowa/B3_mf.ogg",
+            "ff": "iowa/B3_ff.ogg"
+          }
+        },
+        {
+          "name": "C4",
+          "midi": 60,
+          "sourceName": "C4",
+          "files": {
+            "mf": "iowa/C4_mf.ogg",
+            "ff": "iowa/C4_ff.ogg"
+          }
+        },
+        {
+          "name": "Cs4",
+          "midi": 61,
+          "sourceName": "Db4",
+          "files": {
+            "mf": "iowa/Cs4_mf.ogg",
+            "ff": "iowa/Cs4_ff.ogg"
+          }
+        },
+        {
+          "name": "D4",
+          "midi": 62,
+          "sourceName": "D4",
+          "files": {
+            "mf": "iowa/D4_mf.ogg",
+            "ff": "iowa/D4_ff.ogg"
+          }
+        },
+        {
+          "name": "Ds4",
+          "midi": 63,
+          "sourceName": "Eb4",
+          "files": {
+            "mf": "iowa/Ds4_mf.ogg",
+            "ff": "iowa/Ds4_ff.ogg"
+          }
+        },
+        {
+          "name": "E4",
+          "midi": 64,
+          "sourceName": "E4",
+          "files": {
+            "mf": "iowa/E4_mf.ogg",
+            "ff": "iowa/E4_ff.ogg"
+          }
+        },
+        {
+          "name": "F4",
+          "midi": 65,
+          "sourceName": "F4",
+          "files": {
+            "mf": "iowa/F4_mf.ogg",
+            "ff": "iowa/F4_ff.ogg"
+          }
+        },
+        {
+          "name": "Fs4",
+          "midi": 66,
+          "sourceName": "Gb4",
+          "files": {
+            "mf": "iowa/Fs4_mf.ogg",
+            "ff": "iowa/Fs4_ff.ogg"
+          }
+        },
+        {
+          "name": "G4",
+          "midi": 67,
+          "sourceName": "G4",
+          "files": {
+            "mf": "iowa/G4_mf.ogg",
+            "ff": "iowa/G4_ff.ogg"
+          }
+        },
+        {
+          "name": "Gs4",
+          "midi": 68,
+          "sourceName": "Ab4",
+          "files": {
+            "mf": "iowa/Gs4_mf.ogg",
+            "ff": "iowa/Gs4_ff.ogg"
+          }
+        },
+        {
+          "name": "A4",
+          "midi": 69,
+          "sourceName": "A4",
+          "files": {
+            "mf": "iowa/A4_mf.ogg",
+            "ff": "iowa/A4_ff.ogg"
+          }
+        },
+        {
+          "name": "As4",
+          "midi": 70,
+          "sourceName": "Bb4",
+          "files": {
+            "mf": "iowa/As4_mf.ogg",
+            "ff": "iowa/As4_ff.ogg"
+          }
+        },
+        {
+          "name": "B4",
+          "midi": 71,
+          "sourceName": "B4",
+          "files": {
+            "mf": "iowa/B4_mf.ogg",
+            "ff": "iowa/B4_ff.ogg"
+          }
+        },
+        {
+          "name": "C5",
+          "midi": 72,
+          "sourceName": "C5",
+          "files": {
+            "mf": "iowa/C5_mf.ogg",
+            "ff": "iowa/C5_ff.ogg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fluidr3-acoustic-grand-piano",
+      "label": "FluidR3 GM Acoustic Grand Piano",
+      "license": "MIT (FluidR3_GM by Frank Wen; midi-js-soundfonts MP3 renders). Host packaging may also be described as CC-BY depending on distributor.",
+      "credit": "Frank Wen / FluidR3_GM; MP3 renders from midi-js-soundfonts (gleitz.github.io)",
+      "source": "https://gleitz.github.io/midi-js-soundfonts/FluidR3_GM/acoustic_grand_piano-mp3/",
+      "chromatic": true,
+      "layers": [
+        "sample"
+      ],
+      "noteNaming": "Output names use ASCII sharps. FluidR3 source files use flats (Db4, Eb4, Gb4, Ab4, Bb4).",
+      "sourceNameMap": {
+        "F2": "F2",
+        "Fs2": "Gb2",
+        "G2": "G2",
+        "Gs2": "Ab2",
+        "A2": "A2",
+        "As2": "Bb2",
+        "B2": "B2",
+        "C3": "C3",
+        "Cs3": "Db3",
+        "D3": "D3",
+        "Ds3": "Eb3",
+        "E3": "E3",
+        "F3": "F3",
+        "Fs3": "Gb3",
+        "G3": "G3",
+        "Gs3": "Ab3",
+        "A3": "A3",
+        "As3": "Bb3",
+        "B3": "B3",
+        "C4": "C4",
+        "Cs4": "Db4",
+        "D4": "D4",
+        "Ds4": "Eb4",
+        "E4": "E4",
+        "F4": "F4",
+        "Fs4": "Gb4",
+        "G4": "G4",
+        "Gs4": "Ab4",
+        "A4": "A4",
+        "As4": "Bb4",
+        "B4": "B4",
+        "C5": "C5"
+      },
+      "notes": [
+        {
+          "name": "F2",
+          "midi": 41,
+          "sourceName": "F2",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/F2.ogg"
+          }
+        },
+        {
+          "name": "Fs2",
+          "midi": 42,
+          "sourceName": "Gb2",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/Fs2.ogg"
+          }
+        },
+        {
+          "name": "G2",
+          "midi": 43,
+          "sourceName": "G2",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/G2.ogg"
+          }
+        },
+        {
+          "name": "Gs2",
+          "midi": 44,
+          "sourceName": "Ab2",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/Gs2.ogg"
+          }
+        },
+        {
+          "name": "A2",
+          "midi": 45,
+          "sourceName": "A2",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/A2.ogg"
+          }
+        },
+        {
+          "name": "As2",
+          "midi": 46,
+          "sourceName": "Bb2",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/As2.ogg"
+          }
+        },
+        {
+          "name": "B2",
+          "midi": 47,
+          "sourceName": "B2",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/B2.ogg"
+          }
+        },
+        {
+          "name": "C3",
+          "midi": 48,
+          "sourceName": "C3",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/C3.ogg"
+          }
+        },
+        {
+          "name": "Cs3",
+          "midi": 49,
+          "sourceName": "Db3",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/Cs3.ogg"
+          }
+        },
+        {
+          "name": "D3",
+          "midi": 50,
+          "sourceName": "D3",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/D3.ogg"
+          }
+        },
+        {
+          "name": "Ds3",
+          "midi": 51,
+          "sourceName": "Eb3",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/Ds3.ogg"
+          }
+        },
+        {
+          "name": "E3",
+          "midi": 52,
+          "sourceName": "E3",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/E3.ogg"
+          }
+        },
+        {
+          "name": "F3",
+          "midi": 53,
+          "sourceName": "F3",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/F3.ogg"
+          }
+        },
+        {
+          "name": "Fs3",
+          "midi": 54,
+          "sourceName": "Gb3",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/Fs3.ogg"
+          }
+        },
+        {
+          "name": "G3",
+          "midi": 55,
+          "sourceName": "G3",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/G3.ogg"
+          }
+        },
+        {
+          "name": "Gs3",
+          "midi": 56,
+          "sourceName": "Ab3",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/Gs3.ogg"
+          }
+        },
+        {
+          "name": "A3",
+          "midi": 57,
+          "sourceName": "A3",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/A3.ogg"
+          }
+        },
+        {
+          "name": "As3",
+          "midi": 58,
+          "sourceName": "Bb3",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/As3.ogg"
+          }
+        },
+        {
+          "name": "B3",
+          "midi": 59,
+          "sourceName": "B3",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/B3.ogg"
+          }
+        },
+        {
+          "name": "C4",
+          "midi": 60,
+          "sourceName": "C4",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/C4.ogg"
+          }
+        },
+        {
+          "name": "Cs4",
+          "midi": 61,
+          "sourceName": "Db4",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/Cs4.ogg"
+          }
+        },
+        {
+          "name": "D4",
+          "midi": 62,
+          "sourceName": "D4",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/D4.ogg"
+          }
+        },
+        {
+          "name": "Ds4",
+          "midi": 63,
+          "sourceName": "Eb4",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/Ds4.ogg"
+          }
+        },
+        {
+          "name": "E4",
+          "midi": 64,
+          "sourceName": "E4",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/E4.ogg"
+          }
+        },
+        {
+          "name": "F4",
+          "midi": 65,
+          "sourceName": "F4",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/F4.ogg"
+          }
+        },
+        {
+          "name": "Fs4",
+          "midi": 66,
+          "sourceName": "Gb4",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/Fs4.ogg"
+          }
+        },
+        {
+          "name": "G4",
+          "midi": 67,
+          "sourceName": "G4",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/G4.ogg"
+          }
+        },
+        {
+          "name": "Gs4",
+          "midi": 68,
+          "sourceName": "Ab4",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/Gs4.ogg"
+          }
+        },
+        {
+          "name": "A4",
+          "midi": 69,
+          "sourceName": "A4",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/A4.ogg"
+          }
+        },
+        {
+          "name": "As4",
+          "midi": 70,
+          "sourceName": "Bb4",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/As4.ogg"
+          }
+        },
+        {
+          "name": "B4",
+          "midi": 71,
+          "sourceName": "B4",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/B4.ogg"
+          }
+        },
+        {
+          "name": "C5",
+          "midi": 72,
+          "sourceName": "C5",
+          "files": {
+            "sample": "fluidr3/acoustic_grand_piano/C5.ogg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fluidr3-bright-acoustic-piano",
+      "label": "FluidR3 GM Bright Acoustic Piano",
+      "license": "MIT (FluidR3_GM by Frank Wen; midi-js-soundfonts MP3 renders). Host packaging may also be described as CC-BY depending on distributor.",
+      "credit": "Frank Wen / FluidR3_GM; MP3 renders from midi-js-soundfonts (gleitz.github.io)",
+      "source": "https://gleitz.github.io/midi-js-soundfonts/FluidR3_GM/bright_acoustic_piano-mp3/",
+      "chromatic": true,
+      "layers": [
+        "sample"
+      ],
+      "noteNaming": "Output names use ASCII sharps. FluidR3 source files use flats (Db4, Eb4, Gb4, Ab4, Bb4).",
+      "sourceNameMap": {
+        "F2": "F2",
+        "Fs2": "Gb2",
+        "G2": "G2",
+        "Gs2": "Ab2",
+        "A2": "A2",
+        "As2": "Bb2",
+        "B2": "B2",
+        "C3": "C3",
+        "Cs3": "Db3",
+        "D3": "D3",
+        "Ds3": "Eb3",
+        "E3": "E3",
+        "F3": "F3",
+        "Fs3": "Gb3",
+        "G3": "G3",
+        "Gs3": "Ab3",
+        "A3": "A3",
+        "As3": "Bb3",
+        "B3": "B3",
+        "C4": "C4",
+        "Cs4": "Db4",
+        "D4": "D4",
+        "Ds4": "Eb4",
+        "E4": "E4",
+        "F4": "F4",
+        "Fs4": "Gb4",
+        "G4": "G4",
+        "Gs4": "Ab4",
+        "A4": "A4",
+        "As4": "Bb4",
+        "B4": "B4",
+        "C5": "C5"
+      },
+      "notes": [
+        {
+          "name": "F2",
+          "midi": 41,
+          "sourceName": "F2",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/F2.ogg"
+          }
+        },
+        {
+          "name": "Fs2",
+          "midi": 42,
+          "sourceName": "Gb2",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/Fs2.ogg"
+          }
+        },
+        {
+          "name": "G2",
+          "midi": 43,
+          "sourceName": "G2",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/G2.ogg"
+          }
+        },
+        {
+          "name": "Gs2",
+          "midi": 44,
+          "sourceName": "Ab2",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/Gs2.ogg"
+          }
+        },
+        {
+          "name": "A2",
+          "midi": 45,
+          "sourceName": "A2",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/A2.ogg"
+          }
+        },
+        {
+          "name": "As2",
+          "midi": 46,
+          "sourceName": "Bb2",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/As2.ogg"
+          }
+        },
+        {
+          "name": "B2",
+          "midi": 47,
+          "sourceName": "B2",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/B2.ogg"
+          }
+        },
+        {
+          "name": "C3",
+          "midi": 48,
+          "sourceName": "C3",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/C3.ogg"
+          }
+        },
+        {
+          "name": "Cs3",
+          "midi": 49,
+          "sourceName": "Db3",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/Cs3.ogg"
+          }
+        },
+        {
+          "name": "D3",
+          "midi": 50,
+          "sourceName": "D3",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/D3.ogg"
+          }
+        },
+        {
+          "name": "Ds3",
+          "midi": 51,
+          "sourceName": "Eb3",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/Ds3.ogg"
+          }
+        },
+        {
+          "name": "E3",
+          "midi": 52,
+          "sourceName": "E3",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/E3.ogg"
+          }
+        },
+        {
+          "name": "F3",
+          "midi": 53,
+          "sourceName": "F3",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/F3.ogg"
+          }
+        },
+        {
+          "name": "Fs3",
+          "midi": 54,
+          "sourceName": "Gb3",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/Fs3.ogg"
+          }
+        },
+        {
+          "name": "G3",
+          "midi": 55,
+          "sourceName": "G3",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/G3.ogg"
+          }
+        },
+        {
+          "name": "Gs3",
+          "midi": 56,
+          "sourceName": "Ab3",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/Gs3.ogg"
+          }
+        },
+        {
+          "name": "A3",
+          "midi": 57,
+          "sourceName": "A3",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/A3.ogg"
+          }
+        },
+        {
+          "name": "As3",
+          "midi": 58,
+          "sourceName": "Bb3",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/As3.ogg"
+          }
+        },
+        {
+          "name": "B3",
+          "midi": 59,
+          "sourceName": "B3",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/B3.ogg"
+          }
+        },
+        {
+          "name": "C4",
+          "midi": 60,
+          "sourceName": "C4",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/C4.ogg"
+          }
+        },
+        {
+          "name": "Cs4",
+          "midi": 61,
+          "sourceName": "Db4",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/Cs4.ogg"
+          }
+        },
+        {
+          "name": "D4",
+          "midi": 62,
+          "sourceName": "D4",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/D4.ogg"
+          }
+        },
+        {
+          "name": "Ds4",
+          "midi": 63,
+          "sourceName": "Eb4",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/Ds4.ogg"
+          }
+        },
+        {
+          "name": "E4",
+          "midi": 64,
+          "sourceName": "E4",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/E4.ogg"
+          }
+        },
+        {
+          "name": "F4",
+          "midi": 65,
+          "sourceName": "F4",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/F4.ogg"
+          }
+        },
+        {
+          "name": "Fs4",
+          "midi": 66,
+          "sourceName": "Gb4",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/Fs4.ogg"
+          }
+        },
+        {
+          "name": "G4",
+          "midi": 67,
+          "sourceName": "G4",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/G4.ogg"
+          }
+        },
+        {
+          "name": "Gs4",
+          "midi": 68,
+          "sourceName": "Ab4",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/Gs4.ogg"
+          }
+        },
+        {
+          "name": "A4",
+          "midi": 69,
+          "sourceName": "A4",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/A4.ogg"
+          }
+        },
+        {
+          "name": "As4",
+          "midi": 70,
+          "sourceName": "Bb4",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/As4.ogg"
+          }
+        },
+        {
+          "name": "B4",
+          "midi": 71,
+          "sourceName": "B4",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/B4.ogg"
+          }
+        },
+        {
+          "name": "C5",
+          "midi": 72,
+          "sourceName": "C5",
+          "files": {
+            "sample": "fluidr3/bright_acoustic_piano/C5.ogg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fluidr3-electric-piano-1",
+      "label": "FluidR3 GM Electric Piano 1",
+      "license": "MIT (FluidR3_GM by Frank Wen; midi-js-soundfonts MP3 renders). Host packaging may also be described as CC-BY depending on distributor.",
+      "credit": "Frank Wen / FluidR3_GM; MP3 renders from midi-js-soundfonts (gleitz.github.io)",
+      "source": "https://gleitz.github.io/midi-js-soundfonts/FluidR3_GM/electric_piano_1-mp3/",
+      "chromatic": true,
+      "layers": [
+        "sample"
+      ],
+      "noteNaming": "Output names use ASCII sharps. FluidR3 source files use flats (Db4, Eb4, Gb4, Ab4, Bb4).",
+      "sourceNameMap": {
+        "F2": "F2",
+        "Fs2": "Gb2",
+        "G2": "G2",
+        "Gs2": "Ab2",
+        "A2": "A2",
+        "As2": "Bb2",
+        "B2": "B2",
+        "C3": "C3",
+        "Cs3": "Db3",
+        "D3": "D3",
+        "Ds3": "Eb3",
+        "E3": "E3",
+        "F3": "F3",
+        "Fs3": "Gb3",
+        "G3": "G3",
+        "Gs3": "Ab3",
+        "A3": "A3",
+        "As3": "Bb3",
+        "B3": "B3",
+        "C4": "C4",
+        "Cs4": "Db4",
+        "D4": "D4",
+        "Ds4": "Eb4",
+        "E4": "E4",
+        "F4": "F4",
+        "Fs4": "Gb4",
+        "G4": "G4",
+        "Gs4": "Ab4",
+        "A4": "A4",
+        "As4": "Bb4",
+        "B4": "B4",
+        "C5": "C5"
+      },
+      "notes": [
+        {
+          "name": "F2",
+          "midi": 41,
+          "sourceName": "F2",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/F2.ogg"
+          }
+        },
+        {
+          "name": "Fs2",
+          "midi": 42,
+          "sourceName": "Gb2",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/Fs2.ogg"
+          }
+        },
+        {
+          "name": "G2",
+          "midi": 43,
+          "sourceName": "G2",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/G2.ogg"
+          }
+        },
+        {
+          "name": "Gs2",
+          "midi": 44,
+          "sourceName": "Ab2",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/Gs2.ogg"
+          }
+        },
+        {
+          "name": "A2",
+          "midi": 45,
+          "sourceName": "A2",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/A2.ogg"
+          }
+        },
+        {
+          "name": "As2",
+          "midi": 46,
+          "sourceName": "Bb2",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/As2.ogg"
+          }
+        },
+        {
+          "name": "B2",
+          "midi": 47,
+          "sourceName": "B2",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/B2.ogg"
+          }
+        },
+        {
+          "name": "C3",
+          "midi": 48,
+          "sourceName": "C3",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/C3.ogg"
+          }
+        },
+        {
+          "name": "Cs3",
+          "midi": 49,
+          "sourceName": "Db3",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/Cs3.ogg"
+          }
+        },
+        {
+          "name": "D3",
+          "midi": 50,
+          "sourceName": "D3",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/D3.ogg"
+          }
+        },
+        {
+          "name": "Ds3",
+          "midi": 51,
+          "sourceName": "Eb3",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/Ds3.ogg"
+          }
+        },
+        {
+          "name": "E3",
+          "midi": 52,
+          "sourceName": "E3",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/E3.ogg"
+          }
+        },
+        {
+          "name": "F3",
+          "midi": 53,
+          "sourceName": "F3",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/F3.ogg"
+          }
+        },
+        {
+          "name": "Fs3",
+          "midi": 54,
+          "sourceName": "Gb3",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/Fs3.ogg"
+          }
+        },
+        {
+          "name": "G3",
+          "midi": 55,
+          "sourceName": "G3",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/G3.ogg"
+          }
+        },
+        {
+          "name": "Gs3",
+          "midi": 56,
+          "sourceName": "Ab3",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/Gs3.ogg"
+          }
+        },
+        {
+          "name": "A3",
+          "midi": 57,
+          "sourceName": "A3",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/A3.ogg"
+          }
+        },
+        {
+          "name": "As3",
+          "midi": 58,
+          "sourceName": "Bb3",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/As3.ogg"
+          }
+        },
+        {
+          "name": "B3",
+          "midi": 59,
+          "sourceName": "B3",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/B3.ogg"
+          }
+        },
+        {
+          "name": "C4",
+          "midi": 60,
+          "sourceName": "C4",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/C4.ogg"
+          }
+        },
+        {
+          "name": "Cs4",
+          "midi": 61,
+          "sourceName": "Db4",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/Cs4.ogg"
+          }
+        },
+        {
+          "name": "D4",
+          "midi": 62,
+          "sourceName": "D4",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/D4.ogg"
+          }
+        },
+        {
+          "name": "Ds4",
+          "midi": 63,
+          "sourceName": "Eb4",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/Ds4.ogg"
+          }
+        },
+        {
+          "name": "E4",
+          "midi": 64,
+          "sourceName": "E4",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/E4.ogg"
+          }
+        },
+        {
+          "name": "F4",
+          "midi": 65,
+          "sourceName": "F4",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/F4.ogg"
+          }
+        },
+        {
+          "name": "Fs4",
+          "midi": 66,
+          "sourceName": "Gb4",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/Fs4.ogg"
+          }
+        },
+        {
+          "name": "G4",
+          "midi": 67,
+          "sourceName": "G4",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/G4.ogg"
+          }
+        },
+        {
+          "name": "Gs4",
+          "midi": 68,
+          "sourceName": "Ab4",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/Gs4.ogg"
+          }
+        },
+        {
+          "name": "A4",
+          "midi": 69,
+          "sourceName": "A4",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/A4.ogg"
+          }
+        },
+        {
+          "name": "As4",
+          "midi": 70,
+          "sourceName": "Bb4",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/As4.ogg"
+          }
+        },
+        {
+          "name": "B4",
+          "midi": 71,
+          "sourceName": "B4",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/B4.ogg"
+          }
+        },
+        {
+          "name": "C5",
+          "midi": 72,
+          "sourceName": "C5",
+          "files": {
+            "sample": "fluidr3/electric_piano_1/C5.ogg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fluidr3-music-box",
+      "label": "FluidR3 GM Music Box",
+      "license": "MIT (FluidR3_GM by Frank Wen; midi-js-soundfonts MP3 renders). Host packaging may also be described as CC-BY depending on distributor.",
+      "credit": "Frank Wen / FluidR3_GM; MP3 renders from midi-js-soundfonts (gleitz.github.io)",
+      "source": "https://gleitz.github.io/midi-js-soundfonts/FluidR3_GM/music_box-mp3/",
+      "chromatic": true,
+      "layers": [
+        "sample"
+      ],
+      "noteNaming": "Output names use ASCII sharps. FluidR3 source files use flats (Db4, Eb4, Gb4, Ab4, Bb4).",
+      "sourceNameMap": {
+        "F2": "F2",
+        "Fs2": "Gb2",
+        "G2": "G2",
+        "Gs2": "Ab2",
+        "A2": "A2",
+        "As2": "Bb2",
+        "B2": "B2",
+        "C3": "C3",
+        "Cs3": "Db3",
+        "D3": "D3",
+        "Ds3": "Eb3",
+        "E3": "E3",
+        "F3": "F3",
+        "Fs3": "Gb3",
+        "G3": "G3",
+        "Gs3": "Ab3",
+        "A3": "A3",
+        "As3": "Bb3",
+        "B3": "B3",
+        "C4": "C4",
+        "Cs4": "Db4",
+        "D4": "D4",
+        "Ds4": "Eb4",
+        "E4": "E4",
+        "F4": "F4",
+        "Fs4": "Gb4",
+        "G4": "G4",
+        "Gs4": "Ab4",
+        "A4": "A4",
+        "As4": "Bb4",
+        "B4": "B4",
+        "C5": "C5"
+      },
+      "notes": [
+        {
+          "name": "F2",
+          "midi": 41,
+          "sourceName": "F2",
+          "files": {
+            "sample": "fluidr3/music_box/F2.ogg"
+          }
+        },
+        {
+          "name": "Fs2",
+          "midi": 42,
+          "sourceName": "Gb2",
+          "files": {
+            "sample": "fluidr3/music_box/Fs2.ogg"
+          }
+        },
+        {
+          "name": "G2",
+          "midi": 43,
+          "sourceName": "G2",
+          "files": {
+            "sample": "fluidr3/music_box/G2.ogg"
+          }
+        },
+        {
+          "name": "Gs2",
+          "midi": 44,
+          "sourceName": "Ab2",
+          "files": {
+            "sample": "fluidr3/music_box/Gs2.ogg"
+          }
+        },
+        {
+          "name": "A2",
+          "midi": 45,
+          "sourceName": "A2",
+          "files": {
+            "sample": "fluidr3/music_box/A2.ogg"
+          }
+        },
+        {
+          "name": "As2",
+          "midi": 46,
+          "sourceName": "Bb2",
+          "files": {
+            "sample": "fluidr3/music_box/As2.ogg"
+          }
+        },
+        {
+          "name": "B2",
+          "midi": 47,
+          "sourceName": "B2",
+          "files": {
+            "sample": "fluidr3/music_box/B2.ogg"
+          }
+        },
+        {
+          "name": "C3",
+          "midi": 48,
+          "sourceName": "C3",
+          "files": {
+            "sample": "fluidr3/music_box/C3.ogg"
+          }
+        },
+        {
+          "name": "Cs3",
+          "midi": 49,
+          "sourceName": "Db3",
+          "files": {
+            "sample": "fluidr3/music_box/Cs3.ogg"
+          }
+        },
+        {
+          "name": "D3",
+          "midi": 50,
+          "sourceName": "D3",
+          "files": {
+            "sample": "fluidr3/music_box/D3.ogg"
+          }
+        },
+        {
+          "name": "Ds3",
+          "midi": 51,
+          "sourceName": "Eb3",
+          "files": {
+            "sample": "fluidr3/music_box/Ds3.ogg"
+          }
+        },
+        {
+          "name": "E3",
+          "midi": 52,
+          "sourceName": "E3",
+          "files": {
+            "sample": "fluidr3/music_box/E3.ogg"
+          }
+        },
+        {
+          "name": "F3",
+          "midi": 53,
+          "sourceName": "F3",
+          "files": {
+            "sample": "fluidr3/music_box/F3.ogg"
+          }
+        },
+        {
+          "name": "Fs3",
+          "midi": 54,
+          "sourceName": "Gb3",
+          "files": {
+            "sample": "fluidr3/music_box/Fs3.ogg"
+          }
+        },
+        {
+          "name": "G3",
+          "midi": 55,
+          "sourceName": "G3",
+          "files": {
+            "sample": "fluidr3/music_box/G3.ogg"
+          }
+        },
+        {
+          "name": "Gs3",
+          "midi": 56,
+          "sourceName": "Ab3",
+          "files": {
+            "sample": "fluidr3/music_box/Gs3.ogg"
+          }
+        },
+        {
+          "name": "A3",
+          "midi": 57,
+          "sourceName": "A3",
+          "files": {
+            "sample": "fluidr3/music_box/A3.ogg"
+          }
+        },
+        {
+          "name": "As3",
+          "midi": 58,
+          "sourceName": "Bb3",
+          "files": {
+            "sample": "fluidr3/music_box/As3.ogg"
+          }
+        },
+        {
+          "name": "B3",
+          "midi": 59,
+          "sourceName": "B3",
+          "files": {
+            "sample": "fluidr3/music_box/B3.ogg"
+          }
+        },
+        {
+          "name": "C4",
+          "midi": 60,
+          "sourceName": "C4",
+          "files": {
+            "sample": "fluidr3/music_box/C4.ogg"
+          }
+        },
+        {
+          "name": "Cs4",
+          "midi": 61,
+          "sourceName": "Db4",
+          "files": {
+            "sample": "fluidr3/music_box/Cs4.ogg"
+          }
+        },
+        {
+          "name": "D4",
+          "midi": 62,
+          "sourceName": "D4",
+          "files": {
+            "sample": "fluidr3/music_box/D4.ogg"
+          }
+        },
+        {
+          "name": "Ds4",
+          "midi": 63,
+          "sourceName": "Eb4",
+          "files": {
+            "sample": "fluidr3/music_box/Ds4.ogg"
+          }
+        },
+        {
+          "name": "E4",
+          "midi": 64,
+          "sourceName": "E4",
+          "files": {
+            "sample": "fluidr3/music_box/E4.ogg"
+          }
+        },
+        {
+          "name": "F4",
+          "midi": 65,
+          "sourceName": "F4",
+          "files": {
+            "sample": "fluidr3/music_box/F4.ogg"
+          }
+        },
+        {
+          "name": "Fs4",
+          "midi": 66,
+          "sourceName": "Gb4",
+          "files": {
+            "sample": "fluidr3/music_box/Fs4.ogg"
+          }
+        },
+        {
+          "name": "G4",
+          "midi": 67,
+          "sourceName": "G4",
+          "files": {
+            "sample": "fluidr3/music_box/G4.ogg"
+          }
+        },
+        {
+          "name": "Gs4",
+          "midi": 68,
+          "sourceName": "Ab4",
+          "files": {
+            "sample": "fluidr3/music_box/Gs4.ogg"
+          }
+        },
+        {
+          "name": "A4",
+          "midi": 69,
+          "sourceName": "A4",
+          "files": {
+            "sample": "fluidr3/music_box/A4.ogg"
+          }
+        },
+        {
+          "name": "As4",
+          "midi": 70,
+          "sourceName": "Bb4",
+          "files": {
+            "sample": "fluidr3/music_box/As4.ogg"
+          }
+        },
+        {
+          "name": "B4",
+          "midi": 71,
+          "sourceName": "B4",
+          "files": {
+            "sample": "fluidr3/music_box/B4.ogg"
+          }
+        },
+        {
+          "name": "C5",
+          "midi": 72,
+          "sourceName": "C5",
+          "files": {
+            "sample": "fluidr3/music_box/C5.ogg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fluidr3-vibraphone",
+      "label": "FluidR3 GM Vibraphone",
+      "license": "MIT (FluidR3_GM by Frank Wen; midi-js-soundfonts MP3 renders). Host packaging may also be described as CC-BY depending on distributor.",
+      "credit": "Frank Wen / FluidR3_GM; MP3 renders from midi-js-soundfonts (gleitz.github.io)",
+      "source": "https://gleitz.github.io/midi-js-soundfonts/FluidR3_GM/vibraphone-mp3/",
+      "chromatic": true,
+      "layers": [
+        "sample"
+      ],
+      "noteNaming": "Output names use ASCII sharps. FluidR3 source files use flats (Db4, Eb4, Gb4, Ab4, Bb4).",
+      "sourceNameMap": {
+        "F2": "F2",
+        "Fs2": "Gb2",
+        "G2": "G2",
+        "Gs2": "Ab2",
+        "A2": "A2",
+        "As2": "Bb2",
+        "B2": "B2",
+        "C3": "C3",
+        "Cs3": "Db3",
+        "D3": "D3",
+        "Ds3": "Eb3",
+        "E3": "E3",
+        "F3": "F3",
+        "Fs3": "Gb3",
+        "G3": "G3",
+        "Gs3": "Ab3",
+        "A3": "A3",
+        "As3": "Bb3",
+        "B3": "B3",
+        "C4": "C4",
+        "Cs4": "Db4",
+        "D4": "D4",
+        "Ds4": "Eb4",
+        "E4": "E4",
+        "F4": "F4",
+        "Fs4": "Gb4",
+        "G4": "G4",
+        "Gs4": "Ab4",
+        "A4": "A4",
+        "As4": "Bb4",
+        "B4": "B4",
+        "C5": "C5"
+      },
+      "notes": [
+        {
+          "name": "F2",
+          "midi": 41,
+          "sourceName": "F2",
+          "files": {
+            "sample": "fluidr3/vibraphone/F2.ogg"
+          }
+        },
+        {
+          "name": "Fs2",
+          "midi": 42,
+          "sourceName": "Gb2",
+          "files": {
+            "sample": "fluidr3/vibraphone/Fs2.ogg"
+          }
+        },
+        {
+          "name": "G2",
+          "midi": 43,
+          "sourceName": "G2",
+          "files": {
+            "sample": "fluidr3/vibraphone/G2.ogg"
+          }
+        },
+        {
+          "name": "Gs2",
+          "midi": 44,
+          "sourceName": "Ab2",
+          "files": {
+            "sample": "fluidr3/vibraphone/Gs2.ogg"
+          }
+        },
+        {
+          "name": "A2",
+          "midi": 45,
+          "sourceName": "A2",
+          "files": {
+            "sample": "fluidr3/vibraphone/A2.ogg"
+          }
+        },
+        {
+          "name": "As2",
+          "midi": 46,
+          "sourceName": "Bb2",
+          "files": {
+            "sample": "fluidr3/vibraphone/As2.ogg"
+          }
+        },
+        {
+          "name": "B2",
+          "midi": 47,
+          "sourceName": "B2",
+          "files": {
+            "sample": "fluidr3/vibraphone/B2.ogg"
+          }
+        },
+        {
+          "name": "C3",
+          "midi": 48,
+          "sourceName": "C3",
+          "files": {
+            "sample": "fluidr3/vibraphone/C3.ogg"
+          }
+        },
+        {
+          "name": "Cs3",
+          "midi": 49,
+          "sourceName": "Db3",
+          "files": {
+            "sample": "fluidr3/vibraphone/Cs3.ogg"
+          }
+        },
+        {
+          "name": "D3",
+          "midi": 50,
+          "sourceName": "D3",
+          "files": {
+            "sample": "fluidr3/vibraphone/D3.ogg"
+          }
+        },
+        {
+          "name": "Ds3",
+          "midi": 51,
+          "sourceName": "Eb3",
+          "files": {
+            "sample": "fluidr3/vibraphone/Ds3.ogg"
+          }
+        },
+        {
+          "name": "E3",
+          "midi": 52,
+          "sourceName": "E3",
+          "files": {
+            "sample": "fluidr3/vibraphone/E3.ogg"
+          }
+        },
+        {
+          "name": "F3",
+          "midi": 53,
+          "sourceName": "F3",
+          "files": {
+            "sample": "fluidr3/vibraphone/F3.ogg"
+          }
+        },
+        {
+          "name": "Fs3",
+          "midi": 54,
+          "sourceName": "Gb3",
+          "files": {
+            "sample": "fluidr3/vibraphone/Fs3.ogg"
+          }
+        },
+        {
+          "name": "G3",
+          "midi": 55,
+          "sourceName": "G3",
+          "files": {
+            "sample": "fluidr3/vibraphone/G3.ogg"
+          }
+        },
+        {
+          "name": "Gs3",
+          "midi": 56,
+          "sourceName": "Ab3",
+          "files": {
+            "sample": "fluidr3/vibraphone/Gs3.ogg"
+          }
+        },
+        {
+          "name": "A3",
+          "midi": 57,
+          "sourceName": "A3",
+          "files": {
+            "sample": "fluidr3/vibraphone/A3.ogg"
+          }
+        },
+        {
+          "name": "As3",
+          "midi": 58,
+          "sourceName": "Bb3",
+          "files": {
+            "sample": "fluidr3/vibraphone/As3.ogg"
+          }
+        },
+        {
+          "name": "B3",
+          "midi": 59,
+          "sourceName": "B3",
+          "files": {
+            "sample": "fluidr3/vibraphone/B3.ogg"
+          }
+        },
+        {
+          "name": "C4",
+          "midi": 60,
+          "sourceName": "C4",
+          "files": {
+            "sample": "fluidr3/vibraphone/C4.ogg"
+          }
+        },
+        {
+          "name": "Cs4",
+          "midi": 61,
+          "sourceName": "Db4",
+          "files": {
+            "sample": "fluidr3/vibraphone/Cs4.ogg"
+          }
+        },
+        {
+          "name": "D4",
+          "midi": 62,
+          "sourceName": "D4",
+          "files": {
+            "sample": "fluidr3/vibraphone/D4.ogg"
+          }
+        },
+        {
+          "name": "Ds4",
+          "midi": 63,
+          "sourceName": "Eb4",
+          "files": {
+            "sample": "fluidr3/vibraphone/Ds4.ogg"
+          }
+        },
+        {
+          "name": "E4",
+          "midi": 64,
+          "sourceName": "E4",
+          "files": {
+            "sample": "fluidr3/vibraphone/E4.ogg"
+          }
+        },
+        {
+          "name": "F4",
+          "midi": 65,
+          "sourceName": "F4",
+          "files": {
+            "sample": "fluidr3/vibraphone/F4.ogg"
+          }
+        },
+        {
+          "name": "Fs4",
+          "midi": 66,
+          "sourceName": "Gb4",
+          "files": {
+            "sample": "fluidr3/vibraphone/Fs4.ogg"
+          }
+        },
+        {
+          "name": "G4",
+          "midi": 67,
+          "sourceName": "G4",
+          "files": {
+            "sample": "fluidr3/vibraphone/G4.ogg"
+          }
+        },
+        {
+          "name": "Gs4",
+          "midi": 68,
+          "sourceName": "Ab4",
+          "files": {
+            "sample": "fluidr3/vibraphone/Gs4.ogg"
+          }
+        },
+        {
+          "name": "A4",
+          "midi": 69,
+          "sourceName": "A4",
+          "files": {
+            "sample": "fluidr3/vibraphone/A4.ogg"
+          }
+        },
+        {
+          "name": "As4",
+          "midi": 70,
+          "sourceName": "Bb4",
+          "files": {
+            "sample": "fluidr3/vibraphone/As4.ogg"
+          }
+        },
+        {
+          "name": "B4",
+          "midi": 71,
+          "sourceName": "B4",
+          "files": {
+            "sample": "fluidr3/vibraphone/B4.ogg"
+          }
+        },
+        {
+          "name": "C5",
+          "midi": 72,
+          "sourceName": "C5",
+          "files": {
+            "sample": "fluidr3/vibraphone/C5.ogg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fluidr3-acoustic-guitar-nylon",
+      "label": "FluidR3 GM Acoustic Guitar (nylon)",
+      "license": "MIT (FluidR3_GM by Frank Wen; midi-js-soundfonts MP3 renders). Host packaging may also be described as CC-BY depending on distributor.",
+      "credit": "Frank Wen / FluidR3_GM; MP3 renders from midi-js-soundfonts (gleitz.github.io)",
+      "source": "https://gleitz.github.io/midi-js-soundfonts/FluidR3_GM/acoustic_guitar_nylon-mp3/",
+      "chromatic": true,
+      "layers": [
+        "sample"
+      ],
+      "noteNaming": "Output names use ASCII sharps. FluidR3 source files use flats (Db4, Eb4, Gb4, Ab4, Bb4).",
+      "sourceNameMap": {
+        "F2": "F2",
+        "Fs2": "Gb2",
+        "G2": "G2",
+        "Gs2": "Ab2",
+        "A2": "A2",
+        "As2": "Bb2",
+        "B2": "B2",
+        "C3": "C3",
+        "Cs3": "Db3",
+        "D3": "D3",
+        "Ds3": "Eb3",
+        "E3": "E3",
+        "F3": "F3",
+        "Fs3": "Gb3",
+        "G3": "G3",
+        "Gs3": "Ab3",
+        "A3": "A3",
+        "As3": "Bb3",
+        "B3": "B3",
+        "C4": "C4",
+        "Cs4": "Db4",
+        "D4": "D4",
+        "Ds4": "Eb4",
+        "E4": "E4",
+        "F4": "F4",
+        "Fs4": "Gb4",
+        "G4": "G4",
+        "Gs4": "Ab4",
+        "A4": "A4",
+        "As4": "Bb4",
+        "B4": "B4",
+        "C5": "C5"
+      },
+      "notes": [
+        {
+          "name": "F2",
+          "midi": 41,
+          "sourceName": "F2",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/F2.ogg"
+          }
+        },
+        {
+          "name": "Fs2",
+          "midi": 42,
+          "sourceName": "Gb2",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/Fs2.ogg"
+          }
+        },
+        {
+          "name": "G2",
+          "midi": 43,
+          "sourceName": "G2",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/G2.ogg"
+          }
+        },
+        {
+          "name": "Gs2",
+          "midi": 44,
+          "sourceName": "Ab2",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/Gs2.ogg"
+          }
+        },
+        {
+          "name": "A2",
+          "midi": 45,
+          "sourceName": "A2",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/A2.ogg"
+          }
+        },
+        {
+          "name": "As2",
+          "midi": 46,
+          "sourceName": "Bb2",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/As2.ogg"
+          }
+        },
+        {
+          "name": "B2",
+          "midi": 47,
+          "sourceName": "B2",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/B2.ogg"
+          }
+        },
+        {
+          "name": "C3",
+          "midi": 48,
+          "sourceName": "C3",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/C3.ogg"
+          }
+        },
+        {
+          "name": "Cs3",
+          "midi": 49,
+          "sourceName": "Db3",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/Cs3.ogg"
+          }
+        },
+        {
+          "name": "D3",
+          "midi": 50,
+          "sourceName": "D3",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/D3.ogg"
+          }
+        },
+        {
+          "name": "Ds3",
+          "midi": 51,
+          "sourceName": "Eb3",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/Ds3.ogg"
+          }
+        },
+        {
+          "name": "E3",
+          "midi": 52,
+          "sourceName": "E3",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/E3.ogg"
+          }
+        },
+        {
+          "name": "F3",
+          "midi": 53,
+          "sourceName": "F3",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/F3.ogg"
+          }
+        },
+        {
+          "name": "Fs3",
+          "midi": 54,
+          "sourceName": "Gb3",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/Fs3.ogg"
+          }
+        },
+        {
+          "name": "G3",
+          "midi": 55,
+          "sourceName": "G3",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/G3.ogg"
+          }
+        },
+        {
+          "name": "Gs3",
+          "midi": 56,
+          "sourceName": "Ab3",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/Gs3.ogg"
+          }
+        },
+        {
+          "name": "A3",
+          "midi": 57,
+          "sourceName": "A3",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/A3.ogg"
+          }
+        },
+        {
+          "name": "As3",
+          "midi": 58,
+          "sourceName": "Bb3",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/As3.ogg"
+          }
+        },
+        {
+          "name": "B3",
+          "midi": 59,
+          "sourceName": "B3",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/B3.ogg"
+          }
+        },
+        {
+          "name": "C4",
+          "midi": 60,
+          "sourceName": "C4",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/C4.ogg"
+          }
+        },
+        {
+          "name": "Cs4",
+          "midi": 61,
+          "sourceName": "Db4",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/Cs4.ogg"
+          }
+        },
+        {
+          "name": "D4",
+          "midi": 62,
+          "sourceName": "D4",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/D4.ogg"
+          }
+        },
+        {
+          "name": "Ds4",
+          "midi": 63,
+          "sourceName": "Eb4",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/Ds4.ogg"
+          }
+        },
+        {
+          "name": "E4",
+          "midi": 64,
+          "sourceName": "E4",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/E4.ogg"
+          }
+        },
+        {
+          "name": "F4",
+          "midi": 65,
+          "sourceName": "F4",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/F4.ogg"
+          }
+        },
+        {
+          "name": "Fs4",
+          "midi": 66,
+          "sourceName": "Gb4",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/Fs4.ogg"
+          }
+        },
+        {
+          "name": "G4",
+          "midi": 67,
+          "sourceName": "G4",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/G4.ogg"
+          }
+        },
+        {
+          "name": "Gs4",
+          "midi": 68,
+          "sourceName": "Ab4",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/Gs4.ogg"
+          }
+        },
+        {
+          "name": "A4",
+          "midi": 69,
+          "sourceName": "A4",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/A4.ogg"
+          }
+        },
+        {
+          "name": "As4",
+          "midi": 70,
+          "sourceName": "Bb4",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/As4.ogg"
+          }
+        },
+        {
+          "name": "B4",
+          "midi": 71,
+          "sourceName": "B4",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/B4.ogg"
+          }
+        },
+        {
+          "name": "C5",
+          "midi": 72,
+          "sourceName": "C5",
+          "files": {
+            "sample": "fluidr3/acoustic_guitar_nylon/C5.ogg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fluidr3-orchestral-harp",
+      "label": "FluidR3 GM Orchestral Harp",
+      "license": "MIT (FluidR3_GM by Frank Wen; midi-js-soundfonts MP3 renders). Host packaging may also be described as CC-BY depending on distributor.",
+      "credit": "Frank Wen / FluidR3_GM; MP3 renders from midi-js-soundfonts (gleitz.github.io)",
+      "source": "https://gleitz.github.io/midi-js-soundfonts/FluidR3_GM/orchestral_harp-mp3/",
+      "chromatic": true,
+      "layers": [
+        "sample"
+      ],
+      "noteNaming": "Output names use ASCII sharps. FluidR3 source files use flats (Db4, Eb4, Gb4, Ab4, Bb4).",
+      "sourceNameMap": {
+        "F2": "F2",
+        "Fs2": "Gb2",
+        "G2": "G2",
+        "Gs2": "Ab2",
+        "A2": "A2",
+        "As2": "Bb2",
+        "B2": "B2",
+        "C3": "C3",
+        "Cs3": "Db3",
+        "D3": "D3",
+        "Ds3": "Eb3",
+        "E3": "E3",
+        "F3": "F3",
+        "Fs3": "Gb3",
+        "G3": "G3",
+        "Gs3": "Ab3",
+        "A3": "A3",
+        "As3": "Bb3",
+        "B3": "B3",
+        "C4": "C4",
+        "Cs4": "Db4",
+        "D4": "D4",
+        "Ds4": "Eb4",
+        "E4": "E4",
+        "F4": "F4",
+        "Fs4": "Gb4",
+        "G4": "G4",
+        "Gs4": "Ab4",
+        "A4": "A4",
+        "As4": "Bb4",
+        "B4": "B4",
+        "C5": "C5"
+      },
+      "notes": [
+        {
+          "name": "F2",
+          "midi": 41,
+          "sourceName": "F2",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/F2.ogg"
+          }
+        },
+        {
+          "name": "Fs2",
+          "midi": 42,
+          "sourceName": "Gb2",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/Fs2.ogg"
+          }
+        },
+        {
+          "name": "G2",
+          "midi": 43,
+          "sourceName": "G2",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/G2.ogg"
+          }
+        },
+        {
+          "name": "Gs2",
+          "midi": 44,
+          "sourceName": "Ab2",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/Gs2.ogg"
+          }
+        },
+        {
+          "name": "A2",
+          "midi": 45,
+          "sourceName": "A2",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/A2.ogg"
+          }
+        },
+        {
+          "name": "As2",
+          "midi": 46,
+          "sourceName": "Bb2",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/As2.ogg"
+          }
+        },
+        {
+          "name": "B2",
+          "midi": 47,
+          "sourceName": "B2",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/B2.ogg"
+          }
+        },
+        {
+          "name": "C3",
+          "midi": 48,
+          "sourceName": "C3",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/C3.ogg"
+          }
+        },
+        {
+          "name": "Cs3",
+          "midi": 49,
+          "sourceName": "Db3",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/Cs3.ogg"
+          }
+        },
+        {
+          "name": "D3",
+          "midi": 50,
+          "sourceName": "D3",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/D3.ogg"
+          }
+        },
+        {
+          "name": "Ds3",
+          "midi": 51,
+          "sourceName": "Eb3",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/Ds3.ogg"
+          }
+        },
+        {
+          "name": "E3",
+          "midi": 52,
+          "sourceName": "E3",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/E3.ogg"
+          }
+        },
+        {
+          "name": "F3",
+          "midi": 53,
+          "sourceName": "F3",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/F3.ogg"
+          }
+        },
+        {
+          "name": "Fs3",
+          "midi": 54,
+          "sourceName": "Gb3",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/Fs3.ogg"
+          }
+        },
+        {
+          "name": "G3",
+          "midi": 55,
+          "sourceName": "G3",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/G3.ogg"
+          }
+        },
+        {
+          "name": "Gs3",
+          "midi": 56,
+          "sourceName": "Ab3",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/Gs3.ogg"
+          }
+        },
+        {
+          "name": "A3",
+          "midi": 57,
+          "sourceName": "A3",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/A3.ogg"
+          }
+        },
+        {
+          "name": "As3",
+          "midi": 58,
+          "sourceName": "Bb3",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/As3.ogg"
+          }
+        },
+        {
+          "name": "B3",
+          "midi": 59,
+          "sourceName": "B3",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/B3.ogg"
+          }
+        },
+        {
+          "name": "C4",
+          "midi": 60,
+          "sourceName": "C4",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/C4.ogg"
+          }
+        },
+        {
+          "name": "Cs4",
+          "midi": 61,
+          "sourceName": "Db4",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/Cs4.ogg"
+          }
+        },
+        {
+          "name": "D4",
+          "midi": 62,
+          "sourceName": "D4",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/D4.ogg"
+          }
+        },
+        {
+          "name": "Ds4",
+          "midi": 63,
+          "sourceName": "Eb4",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/Ds4.ogg"
+          }
+        },
+        {
+          "name": "E4",
+          "midi": 64,
+          "sourceName": "E4",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/E4.ogg"
+          }
+        },
+        {
+          "name": "F4",
+          "midi": 65,
+          "sourceName": "F4",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/F4.ogg"
+          }
+        },
+        {
+          "name": "Fs4",
+          "midi": 66,
+          "sourceName": "Gb4",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/Fs4.ogg"
+          }
+        },
+        {
+          "name": "G4",
+          "midi": 67,
+          "sourceName": "G4",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/G4.ogg"
+          }
+        },
+        {
+          "name": "Gs4",
+          "midi": 68,
+          "sourceName": "Ab4",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/Gs4.ogg"
+          }
+        },
+        {
+          "name": "A4",
+          "midi": 69,
+          "sourceName": "A4",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/A4.ogg"
+          }
+        },
+        {
+          "name": "As4",
+          "midi": 70,
+          "sourceName": "Bb4",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/As4.ogg"
+          }
+        },
+        {
+          "name": "B4",
+          "midi": 71,
+          "sourceName": "B4",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/B4.ogg"
+          }
+        },
+        {
+          "name": "C5",
+          "midi": 72,
+          "sourceName": "C5",
+          "files": {
+            "sample": "fluidr3/orchestral_harp/C5.ogg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fluidr3-choir-aahs",
+      "label": "FluidR3 GM Choir Aahs",
+      "license": "MIT (FluidR3_GM by Frank Wen; midi-js-soundfonts MP3 renders). Host packaging may also be described as CC-BY depending on distributor.",
+      "credit": "Frank Wen / FluidR3_GM; MP3 renders from midi-js-soundfonts (gleitz.github.io)",
+      "source": "https://gleitz.github.io/midi-js-soundfonts/FluidR3_GM/choir_aahs-mp3/",
+      "chromatic": true,
+      "layers": [
+        "sample"
+      ],
+      "noteNaming": "Output names use ASCII sharps. FluidR3 source files use flats (Db4, Eb4, Gb4, Ab4, Bb4).",
+      "sourceNameMap": {
+        "F2": "F2",
+        "Fs2": "Gb2",
+        "G2": "G2",
+        "Gs2": "Ab2",
+        "A2": "A2",
+        "As2": "Bb2",
+        "B2": "B2",
+        "C3": "C3",
+        "Cs3": "Db3",
+        "D3": "D3",
+        "Ds3": "Eb3",
+        "E3": "E3",
+        "F3": "F3",
+        "Fs3": "Gb3",
+        "G3": "G3",
+        "Gs3": "Ab3",
+        "A3": "A3",
+        "As3": "Bb3",
+        "B3": "B3",
+        "C4": "C4",
+        "Cs4": "Db4",
+        "D4": "D4",
+        "Ds4": "Eb4",
+        "E4": "E4",
+        "F4": "F4",
+        "Fs4": "Gb4",
+        "G4": "G4",
+        "Gs4": "Ab4",
+        "A4": "A4",
+        "As4": "Bb4",
+        "B4": "B4",
+        "C5": "C5"
+      },
+      "notes": [
+        {
+          "name": "F2",
+          "midi": 41,
+          "sourceName": "F2",
+          "files": {
+            "sample": "fluidr3/choir_aahs/F2.ogg"
+          }
+        },
+        {
+          "name": "Fs2",
+          "midi": 42,
+          "sourceName": "Gb2",
+          "files": {
+            "sample": "fluidr3/choir_aahs/Fs2.ogg"
+          }
+        },
+        {
+          "name": "G2",
+          "midi": 43,
+          "sourceName": "G2",
+          "files": {
+            "sample": "fluidr3/choir_aahs/G2.ogg"
+          }
+        },
+        {
+          "name": "Gs2",
+          "midi": 44,
+          "sourceName": "Ab2",
+          "files": {
+            "sample": "fluidr3/choir_aahs/Gs2.ogg"
+          }
+        },
+        {
+          "name": "A2",
+          "midi": 45,
+          "sourceName": "A2",
+          "files": {
+            "sample": "fluidr3/choir_aahs/A2.ogg"
+          }
+        },
+        {
+          "name": "As2",
+          "midi": 46,
+          "sourceName": "Bb2",
+          "files": {
+            "sample": "fluidr3/choir_aahs/As2.ogg"
+          }
+        },
+        {
+          "name": "B2",
+          "midi": 47,
+          "sourceName": "B2",
+          "files": {
+            "sample": "fluidr3/choir_aahs/B2.ogg"
+          }
+        },
+        {
+          "name": "C3",
+          "midi": 48,
+          "sourceName": "C3",
+          "files": {
+            "sample": "fluidr3/choir_aahs/C3.ogg"
+          }
+        },
+        {
+          "name": "Cs3",
+          "midi": 49,
+          "sourceName": "Db3",
+          "files": {
+            "sample": "fluidr3/choir_aahs/Cs3.ogg"
+          }
+        },
+        {
+          "name": "D3",
+          "midi": 50,
+          "sourceName": "D3",
+          "files": {
+            "sample": "fluidr3/choir_aahs/D3.ogg"
+          }
+        },
+        {
+          "name": "Ds3",
+          "midi": 51,
+          "sourceName": "Eb3",
+          "files": {
+            "sample": "fluidr3/choir_aahs/Ds3.ogg"
+          }
+        },
+        {
+          "name": "E3",
+          "midi": 52,
+          "sourceName": "E3",
+          "files": {
+            "sample": "fluidr3/choir_aahs/E3.ogg"
+          }
+        },
+        {
+          "name": "F3",
+          "midi": 53,
+          "sourceName": "F3",
+          "files": {
+            "sample": "fluidr3/choir_aahs/F3.ogg"
+          }
+        },
+        {
+          "name": "Fs3",
+          "midi": 54,
+          "sourceName": "Gb3",
+          "files": {
+            "sample": "fluidr3/choir_aahs/Fs3.ogg"
+          }
+        },
+        {
+          "name": "G3",
+          "midi": 55,
+          "sourceName": "G3",
+          "files": {
+            "sample": "fluidr3/choir_aahs/G3.ogg"
+          }
+        },
+        {
+          "name": "Gs3",
+          "midi": 56,
+          "sourceName": "Ab3",
+          "files": {
+            "sample": "fluidr3/choir_aahs/Gs3.ogg"
+          }
+        },
+        {
+          "name": "A3",
+          "midi": 57,
+          "sourceName": "A3",
+          "files": {
+            "sample": "fluidr3/choir_aahs/A3.ogg"
+          }
+        },
+        {
+          "name": "As3",
+          "midi": 58,
+          "sourceName": "Bb3",
+          "files": {
+            "sample": "fluidr3/choir_aahs/As3.ogg"
+          }
+        },
+        {
+          "name": "B3",
+          "midi": 59,
+          "sourceName": "B3",
+          "files": {
+            "sample": "fluidr3/choir_aahs/B3.ogg"
+          }
+        },
+        {
+          "name": "C4",
+          "midi": 60,
+          "sourceName": "C4",
+          "files": {
+            "sample": "fluidr3/choir_aahs/C4.ogg"
+          }
+        },
+        {
+          "name": "Cs4",
+          "midi": 61,
+          "sourceName": "Db4",
+          "files": {
+            "sample": "fluidr3/choir_aahs/Cs4.ogg"
+          }
+        },
+        {
+          "name": "D4",
+          "midi": 62,
+          "sourceName": "D4",
+          "files": {
+            "sample": "fluidr3/choir_aahs/D4.ogg"
+          }
+        },
+        {
+          "name": "Ds4",
+          "midi": 63,
+          "sourceName": "Eb4",
+          "files": {
+            "sample": "fluidr3/choir_aahs/Ds4.ogg"
+          }
+        },
+        {
+          "name": "E4",
+          "midi": 64,
+          "sourceName": "E4",
+          "files": {
+            "sample": "fluidr3/choir_aahs/E4.ogg"
+          }
+        },
+        {
+          "name": "F4",
+          "midi": 65,
+          "sourceName": "F4",
+          "files": {
+            "sample": "fluidr3/choir_aahs/F4.ogg"
+          }
+        },
+        {
+          "name": "Fs4",
+          "midi": 66,
+          "sourceName": "Gb4",
+          "files": {
+            "sample": "fluidr3/choir_aahs/Fs4.ogg"
+          }
+        },
+        {
+          "name": "G4",
+          "midi": 67,
+          "sourceName": "G4",
+          "files": {
+            "sample": "fluidr3/choir_aahs/G4.ogg"
+          }
+        },
+        {
+          "name": "Gs4",
+          "midi": 68,
+          "sourceName": "Ab4",
+          "files": {
+            "sample": "fluidr3/choir_aahs/Gs4.ogg"
+          }
+        },
+        {
+          "name": "A4",
+          "midi": 69,
+          "sourceName": "A4",
+          "files": {
+            "sample": "fluidr3/choir_aahs/A4.ogg"
+          }
+        },
+        {
+          "name": "As4",
+          "midi": 70,
+          "sourceName": "Bb4",
+          "files": {
+            "sample": "fluidr3/choir_aahs/As4.ogg"
+          }
+        },
+        {
+          "name": "B4",
+          "midi": 71,
+          "sourceName": "B4",
+          "files": {
+            "sample": "fluidr3/choir_aahs/B4.ogg"
+          }
+        },
+        {
+          "name": "C5",
+          "midi": 72,
+          "sourceName": "C5",
+          "files": {
+            "sample": "fluidr3/choir_aahs/C5.ogg"
+          }
+        }
+      ]
+    }
+  ]
+}
